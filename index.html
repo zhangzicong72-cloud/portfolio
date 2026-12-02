@@ -1,0 +1,2586 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="canonical" href="https://zhangzicong72-cloud.github.io/portfolio/">
+<title>张梓聪 · 作品集案例版 | 医学部 SKILL 平台与垂直工具矩阵</title>
+<meta name="description" content="以案例为单位的能力证明：内部工具平台与 7 个垂直系统，涵盖业务目标、角色、解决思路、可核实的成果与能力边界。">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="alternate icon" href="assets/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="apple-touch-icon" href="assets/favicon-64.png">
+<meta name="theme-color" content="#0A0D10">
+<style>
+/* ============================================================
+   DESIGN SYSTEM · 深墨 + 医疗蓝 + 单一强调色
+   ============================================================ */
+:root{
+  --bg:#0A0D10;
+  --card:#11161B;
+  --ink:#E9EFF5;
+  --ink-soft:#A9B6C2;
+  --muted:#7B8994;
+  --hair:#232C35;
+  --hair-2:#1A222A;
+  --navy:#4CE0C3;
+  --navy-2:#3ACBB2;
+  --navy-deep:#05070A;
+  --teal:#4CE0C3;
+  --teal-soft:rgba(76,224,195,.12);
+  --gold:#F0B03C;
+  --gold-soft:rgba(240,176,60,.13);
+  --blue:#63A9FF;
+  --r-lg:14px;
+  --r-md:10px;
+  --r-sm:6px;
+  --sh-1:0 1px 2px rgba(0,0,0,.5);
+  --sh-2:0 24px 60px -30px rgba(0,0,0,.9);
+  --max:1160px;
+  --ease:cubic-bezier(.22,.61,.36,1);
+  --mono:ui-monospace,"SFMono-Regular",Menlo,Consolas,"Liberation Mono",monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  font-size:15.5px;line-height:1.72;
+  -webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;
+}
+a{color:var(--navy);text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+img{max-width:100%}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 28px}
+::selection{background:rgba(14,124,134,.18)}
+:focus-visible{outline:2px solid var(--teal);outline-offset:3px;border-radius:4px}
+
+/* ---------- 顶栏 ---------- */
+.topbar{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.84);
+  -webkit-backdrop-filter:saturate(180%) blur(14px);
+  backdrop-filter:saturate(180%) blur(14px);
+  border-bottom:1px solid var(--hair);
+}
+.topbar .wrap{display:flex;align-items:center;gap:28px;height:62px}
+.progress{position:absolute;left:0;right:0;bottom:-1px;height:2px;overflow:hidden;pointer-events:none}
+.progress i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--navy),var(--teal))}
+.brand{display:flex;align-items:center;gap:11px;font-weight:700;color:var(--ink);letter-spacing:-.01em}
+.brand:hover{text-decoration:none}
+.brand i{
+  width:28px;height:28px;border-radius:8px;display:grid;place-items:center;flex:none;
+  background:linear-gradient(145deg,#123A5A,#0A1C2B);color:#fff;font-style:normal;
+  font-size:12.5px;font-weight:800;letter-spacing:0;
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.10),0 4px 10px -4px rgba(10,28,43,.5);
+}
+.brand small{font-weight:500;color:var(--muted);font-size:12px;letter-spacing:.16em;text-transform:uppercase}
+.nav{display:flex;gap:4px;margin-left:auto}
+.nav a{
+  position:relative;padding:6px 11px;border-radius:7px;color:var(--ink-soft);
+  font-size:13.5px;transition:color .18s var(--ease),background .18s var(--ease);
+}
+.nav a:hover{color:var(--ink);background:rgba(13,43,69,.05);text-decoration:none}
+.nav a.on{color:var(--navy);font-weight:600}
+.nav a.on::after{
+  content:"";position:absolute;left:11px;right:11px;bottom:1px;height:2px;
+  background:var(--teal);border-radius:2px;
+}
+.btn-print{
+  border:1px solid var(--hair);background:#fff;color:var(--ink-soft);
+  padding:7px 14px;border-radius:999px;font-size:13px;cursor:pointer;font-family:inherit;
+  transition:.2s var(--ease);white-space:nowrap;
+}
+.btn-print:hover{border-color:#C6D2DF;color:var(--navy);box-shadow:var(--sh-1)}
+.btn-print .p-mini{display:none}
+@media(max-width:900px){
+  .nav{display:none}
+  .topbar .wrap{gap:12px;height:58px}
+  .btn-print{margin-left:auto}}
+@media(max-width:620px){
+  .brand{white-space:nowrap;font-size:15px}
+  .brand small{display:none}
+  .btn-print{font-size:12.5px;padding:6px 11px}
+  .btn-print .p-full{display:none}
+  .btn-print .p-mini{display:inline}}
+
+/* ---------- 通用 ---------- */
+section{padding:84px 0}
+section + section{border-top:1px solid var(--hair-2)}
+.sec-head{max-width:960px;margin-bottom:40px}
+.kicker{
+  display:inline-flex;align-items:center;gap:10px;margin-bottom:16px;
+  font-size:12px;letter-spacing:.16em;font-weight:600;color:var(--muted);
+}
+.idx{
+  color:var(--navy);font-family:var(--mono);font-size:12.5px;font-weight:600;
+  letter-spacing:.08em;font-variant-numeric:tabular-nums;
+}
+h1,h2,h3,h4{margin:0;line-height:1.3;letter-spacing:-.02em;font-weight:750;font-family:"DengXian","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+h2{font-size:clamp(23px,2.5vw,31px);line-height:1.3;letter-spacing:-.028em}
+h3{font-size:17px}
+.sec-head p{margin:14px 0 0;color:var(--muted);font-size:14.6px;line-height:1.75;max-width:74ch}
+.card{background:var(--card);border:1px solid var(--hair);border-radius:var(--r-lg)}
+.tag{
+  display:inline-block;padding:2px 9px;border-radius:999px;font-size:12px;
+  background:rgba(13,43,69,.06);color:var(--navy-2);font-weight:600;letter-spacing:.04em;
+}
+.tbd{
+  display:inline-block;padding:1px 7px;border-radius:5px;font-size:12px;
+  background:var(--gold-soft);color:var(--gold);border:1px solid #EBD6AE;font-weight:600;
+  white-space:nowrap;
+}
+.hl{color:var(--navy);font-weight:600;font-variant-numeric:tabular-nums}
+
+/* ---------- 首屏 ---------- */
+.hero{
+  position:relative;padding:78px 0 70px;background:#fff;
+  border-bottom:1px solid var(--hair);overflow:hidden;
+}
+.hero::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:
+    radial-gradient(720px 320px at 82% -12%, rgba(14,124,134,.10), transparent 68%),
+    radial-gradient(560px 280px at 4% -6%, rgba(13,43,69,.07), transparent 66%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:linear-gradient(to right, rgba(13,43,69,.05) 1px, transparent 1px);
+  background-size:88px 100%;
+  -webkit-mask-image:linear-gradient(to bottom, rgba(0,0,0,.55), transparent 62%);
+  mask-image:linear-gradient(to bottom, rgba(0,0,0,.55), transparent 62%);
+}
+.hero .wrap{position:relative;z-index:1}
+.hero-grid{display:grid;grid-template-columns:1.52fr .88fr;gap:52px;align-items:start}
+.hero h1{
+  font-size:clamp(28px,3.05vw,41px);line-height:1.22;letter-spacing:-.03em;
+  font-weight:800;
+}
+.hero h1 em{position:relative;z-index:0;font-style:normal;color:var(--navy)}
+.hero h1 em::after{
+  content:"";position:absolute;left:-.06em;right:-.06em;bottom:.03em;height:.30em;
+  background:rgba(14,124,134,.24);border-radius:2px;z-index:-1;
+}
+.hero-lead{margin:20px 0 0;font-size:16.5px;line-height:1.78;color:var(--ink-soft);max-width:60ch}
+.hero-meta{
+  display:flex;flex-wrap:wrap;margin-top:30px;padding-top:20px;
+  border-top:1px solid var(--hair);
+}
+.chip{
+  padding:0 20px;border-left:1px solid var(--hair);
+  font-size:12px;color:var(--muted);letter-spacing:.04em;
+}
+.chip:first-child{padding-left:0;border-left:0}
+.chip b{
+  display:block;margin-top:3px;color:var(--ink);font-size:15.5px;font-weight:700;
+  letter-spacing:-.01em;font-variant-numeric:tabular-nums;
+}
+.facts{background:#fff;border:1px solid var(--hair);border-radius:var(--r-lg);overflow:hidden}
+.facts-hd{
+  display:flex;justify-content:space-between;align-items:center;gap:10px;
+  padding:14px 20px;border-bottom:1px solid var(--hair);
+  font-size:12px;letter-spacing:.14em;font-weight:700;color:var(--muted);text-transform:uppercase;
+}
+.facts-hd span{font-weight:500;letter-spacing:.04em;text-transform:none;color:#76879A;font-size:12px}
+.facts dl{margin:0;padding:4px 20px 12px}
+.facts .row{
+  display:grid;grid-template-columns:84px 1fr;gap:14px;
+  padding:11px 0;border-bottom:1px solid var(--hair-2);font-size:13.8px;line-height:1.62;
+}
+.facts .row:last-child{border-bottom:0}
+.facts dt{color:#76879A;font-size:12.5px;letter-spacing:.02em}
+.facts dd{margin:0;color:var(--ink-soft)}
+.pos{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:38px}
+.pos div{border-top:2px solid var(--navy);padding-top:14px}
+.pos b{display:block;font-size:13.5px;letter-spacing:.04em;margin-bottom:5px}
+.pos p{margin:0;font-size:13px;color:var(--muted);line-height:1.68}
+@media(max-width:900px){
+  .hero{padding:56px 0 52px}
+  .hero-grid{grid-template-columns:1fr;gap:36px}
+  .pos{grid-template-columns:1fr;gap:16px}}
+@media(max-width:620px){
+  .hero h1{font-size:23px;line-height:1.46}
+  .hero h1 br{display:none}
+  .hero-lead{font-size:15px}
+  .hero-meta{display:grid;grid-template-columns:1fr 1fr;gap:18px 0;margin-top:26px;padding-top:18px}
+  .chip{padding:0 0 0 16px}
+  .chip:nth-child(odd){padding-left:0;border-left:0}}
+
+/* ---------- 深色数据带 ---------- */
+.band{
+  position:relative;background:var(--navy-deep);color:#E6EDF3;
+  padding:46px 0;border-top:0;overflow:hidden;
+}
+.band::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:
+    linear-gradient(rgba(255,255,255,.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.045) 1px, transparent 1px);
+  background-size:52px 52px;
+  -webkit-mask-image:radial-gradient(circle at 78% 0%, #000, transparent 72%);
+  mask-image:radial-gradient(circle at 78% 0%, #000, transparent 72%);
+}
+.band .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1fr auto;gap:44px;align-items:center}
+.band-kicker{
+  font-size:12px;letter-spacing:.18em;color:#7E9BB1;text-transform:uppercase;
+  display:flex;align-items:center;gap:10px;
+}
+.band-kicker::before{content:"";width:22px;height:1px;background:#3C5A70}
+.band-lead p{margin:12px 0 0;font-size:15px;color:#A9BCCB;max-width:40ch;line-height:1.7}
+.band-nums{display:grid;grid-template-columns:repeat(4,auto);gap:46px}
+.band-nums div{position:relative;padding-left:18px;border-left:1px solid rgba(255,255,255,.12)}
+.band-nums div:first-child{padding-left:0;border-left:0}
+.band-nums b{
+  display:block;font-size:42px;line-height:1;font-weight:800;letter-spacing:-.04em;
+  color:#fff;font-variant-numeric:tabular-nums;
+}
+.band-nums span{display:block;margin-top:9px;font-size:12px;color:#8AA0B4;letter-spacing:.08em}
+@media(max-width:940px){
+  .band .wrap{grid-template-columns:1fr;gap:26px}
+  .band-nums{grid-template-columns:repeat(2,1fr);gap:26px}
+  .band-nums div{padding-left:14px}
+  .band-nums div:nth-child(odd){padding-left:0;border-left:0}
+  .band-nums b{font-size:30px}}
+
+/* ---------- 案例 ---------- */
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:26px}
+.tab{
+  font-family:inherit;font-size:13.5px;padding:8px 16px;border-radius:999px;cursor:pointer;
+  border:1px solid var(--hair);background:#fff;color:var(--ink-soft);
+  display:inline-flex;align-items:center;gap:8px;
+  transition:background .18s var(--ease),border-color .18s var(--ease),color .18s var(--ease);
+}
+.tab span{font-size:12px;color:#7C8C9E;font-variant-numeric:tabular-nums}
+.tab:hover{border-color:#C6D2DF;color:var(--ink)}
+.tab[aria-selected="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
+.tab[aria-selected="true"] span{color:rgba(255,255,255,.62)}
+.panel{display:none;overflow:hidden}
+.panel.is-on{display:block}
+.case-top{
+  display:flex;justify-content:space-between;align-items:flex-start;gap:26px;flex-wrap:wrap;
+  padding:26px 30px;border-bottom:1px solid var(--hair);background:linear-gradient(180deg,#FBFCFD,#fff);
+}
+.case-top h3{font-size:19px;letter-spacing:-.022em}
+.case-top p{margin:8px 0 0;color:var(--muted);font-size:14px;max-width:62ch}
+.case-top .ver{font-size:12.5px;color:#76879A;margin-top:10px;line-height:1.6;font-variant-numeric:tabular-nums}
+.case-body{display:grid;grid-template-columns:1fr 1fr}
+.cellfield{padding:24px 30px;border-bottom:1px solid var(--hair-2);border-right:1px solid var(--hair-2)}
+.cellfield:nth-child(2n){border-right:0}
+.cellfield.wide{grid-column:1/-1;border-right:0}
+.cellfield:nth-child(3),.cellfield:nth-child(4){grid-column:1/-1;border-right:0}
+.cellfield.wide p{max-width:96ch}
+.cellfield:nth-child(4) ul{columns:2;column-gap:40px}
+.cellfield:nth-child(4) li{break-inside:avoid;margin:5px 0}
+.cellfield:last-child{border-bottom:0}
+.ftitle{
+  display:flex;align-items:center;gap:9px;margin-bottom:11px;
+  font-size:12px;font-weight:700;letter-spacing:.13em;color:#5D6E82;
+}
+.ftitle i{width:16px;height:2px;background:var(--teal);border-radius:2px;flex:none}
+.cellfield p{margin:0;font-size:14.4px;color:var(--ink-soft);line-height:1.8}
+.cellfield ul{margin:0;padding-left:18px;font-size:14.4px;color:var(--ink-soft);line-height:1.8}
+.cellfield li{margin:4px 0}
+.cellfield li::marker{color:#9FBCCB}
+.cellfield b{color:var(--ink)}
+.resultbox{background:#FAFBFC;border:1px solid var(--hair-2);border-radius:var(--r-md);padding:4px 16px}
+.rl{
+  display:flex;gap:14px;padding:10px 0;border-bottom:1px dashed var(--hair-2);font-size:14px;
+}
+.rl:last-child{border-bottom:0}
+.rl b{
+  flex:none;width:62px;padding-top:2px;color:#5D6E82;font-weight:600;
+  font-size:12px;letter-spacing:.08em;
+}
+.rl span{color:var(--ink-soft);line-height:1.7}
+.rl span b{width:auto;padding:0;color:var(--navy);letter-spacing:0;font-size:inherit;font-variant-numeric:tabular-nums}
+.src{display:block;margin-top:10px;font-size:12px;color:#7C8C9E;letter-spacing:.02em}
+.capability{
+  border-left:3px solid var(--teal);
+  background:linear-gradient(90deg,rgba(233,244,245,.9),rgba(233,244,245,.15));
+  padding:14px 18px;border-radius:0 var(--r-md) var(--r-md) 0;
+  font-size:14px;color:#0A4E55;line-height:1.78;
+}
+.capability b{color:#07454B}
+@media(max-width:840px){
+  .case-body{grid-template-columns:1fr}
+  .cellfield{border-right:0;padding:20px 22px}
+  .cellfield:nth-child(4) ul{columns:1}
+  .case-top{padding:22px}}
+
+/* ---------- 系统能力 ---------- */
+.sys-table{
+  width:100%;border-collapse:separate;border-spacing:0;font-size:14px;
+  background:#fff;border:1px solid var(--hair);border-radius:var(--r-lg);overflow:hidden;
+}
+.sys-table th{
+  text-align:left;padding:13px 18px;background:#FAFBFC;border-bottom:1px solid var(--hair);
+  font-size:12px;letter-spacing:.14em;color:#76879A;font-weight:700;white-space:nowrap;
+}
+.sys-table td{
+  padding:17px 18px;border-bottom:1px solid var(--hair-2);vertical-align:top;
+  color:var(--ink-soft);line-height:1.72;
+}
+.sys-table tbody tr:last-child td{border-bottom:0}
+.sys-table tbody tr{transition:background .18s var(--ease)}
+.sys-table tbody tr:hover{background:#FBFCFE}
+.sys-name{display:block;font-weight:700;color:var(--ink);font-size:14.5px;letter-spacing:-.01em}
+.sys-name + em{font-style:normal;display:block;margin-top:4px;font-size:12px;color:#76879A;font-variant-numeric:tabular-nums}
+.mine{color:#0A4E55}
+.boundary{color:#7A5310}
+.boundary b{color:#8A5B0B}
+@media(max-width:900px){
+  .sys-table,.sys-table thead,.sys-table tbody,.sys-table tr,.sys-table td,.sys-table th{display:block}
+  .sys-table thead{display:none}
+  .sys-table{border:0;background:transparent}
+  .sys-table tr{
+    background:#fff;border:1px solid var(--hair);border-radius:var(--r-md);
+    padding:8px 0;margin-bottom:10px;
+  }
+  .sys-table td{border:0;padding:8px 18px}
+  .sys-table td::before{
+    content:attr(data-l);display:block;margin-bottom:3px;
+    font-size:12px;letter-spacing:.14em;color:#76879A;font-weight:700;
+  }}
+.legend{display:flex;gap:20px;flex-wrap:wrap;margin-top:16px;font-size:12px;color:#76879A}
+.legend i{display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:6px;vertical-align:1px}
+
+/* ---------- 系统切换器 ---------- */
+.sys-switch{display:grid;grid-template-columns:264px minmax(0,1fr);gap:22px;margin-top:24px;align-items:start}
+@media(max-width:980px){.sys-switch{grid-template-columns:1fr;gap:14px}}
+.sys-list{display:flex;flex-direction:column;gap:3px;position:sticky;top:82px}
+@media(max-width:980px){
+  .sys-list{position:static;flex-direction:row;overflow-x:auto;gap:7px;padding-bottom:8px;
+    scrollbar-width:thin;-webkit-overflow-scrolling:touch}}
+.sys-item{
+  display:flex;align-items:center;gap:10px;width:100%;text-align:left;
+  padding:9px 11px;border:1px solid transparent;border-radius:9px;background:transparent;
+  font-family:inherit;cursor:pointer;transition:background .16s var(--ease),border-color .16s var(--ease);
+}
+@media(max-width:980px){.sys-item{width:auto;flex:none;white-space:nowrap}}
+.sys-item:hover{background:rgba(13,43,69,.045)}
+.sys-item.is-on{background:#fff;border-color:var(--hair);box-shadow:var(--sh-1)}
+.sys-no{
+  flex:none;width:21px;height:21px;border-radius:5px;display:grid;place-items:center;
+  background:#EDF1F6;color:#6B7C90;font-size:12px;font-weight:700;font-variant-numeric:tabular-nums;
+  transition:.16s var(--ease);
+}
+.sys-item.is-on .sys-no{background:var(--navy);color:#fff}
+.sys-txt{display:flex;flex-direction:column;min-width:0}
+.sys-txt b{font-size:13.4px;font-weight:600;color:var(--ink);letter-spacing:-.01em;white-space:nowrap}
+.sys-item.is-on .sys-txt b{color:var(--navy)}
+.sys-txt em{font-style:normal;font-size:12px;color:#8C9CAD;margin-top:2px;font-variant-numeric:tabular-nums}
+@media(max-width:980px){.sys-txt em{display:none}}
+.sys-panel{display:none;background:#fff;border:1px solid var(--hair);border-radius:var(--r-lg);overflow:hidden}
+.sys-panel.is-on{display:block}
+.sys-media{position:relative;background:#08161F}
+.sys-media video{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;background:#08161F}
+.sys-play{
+  position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
+  border:0;cursor:pointer;font-family:inherit;color:#fff;background:rgba(8,22,31,.10);
+  transition:background .2s var(--ease);
+}
+.sys-play:hover{background:rgba(8,22,31,.22)}
+.sys-play[hidden]{display:none}
+.sys-play .pill{
+  display:inline-flex;align-items:center;gap:11px;padding:7px 20px 7px 7px;border-radius:999px;
+  background:rgba(8,22,31,.62);border:1px solid rgba(255,255,255,.18);
+  font-size:13.5px;font-weight:600;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
+  box-shadow:0 14px 30px -14px rgba(0,0,0,.7);transition:transform .2s var(--ease),background .2s var(--ease);
+}
+.sys-play:hover .pill{transform:translateY(-1px);background:rgba(8,22,31,.74)}
+.sys-play i{
+  width:42px;height:42px;border-radius:50%;display:grid;place-items:center;flex:none;
+  background:#fff;color:var(--navy);font-style:normal;font-size:12px;
+}
+.sys-head{padding:20px 26px 6px}
+.sys-title{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.sys-title h3{font-size:19px;letter-spacing:-.02em}
+.sys-tag{
+  font-size:12px;font-weight:600;padding:2px 9px;border-radius:999px;
+  background:var(--teal-soft);color:#0A5B62;letter-spacing:.03em;
+}
+.sys-meta{margin-top:6px;font-size:12px;color:#8C9CAD;font-variant-numeric:tabular-nums}
+.sys-intro{margin:11px 0 0;font-size:14.3px;line-height:1.78;color:var(--ink-soft);max-width:88ch}
+.sys-cols{display:grid;grid-template-columns:1fr 1fr;margin-top:18px;border-top:1px solid var(--hair)}
+.sys-col.prob{grid-column:1/-1;border-right:0;border-bottom:1px solid var(--hair-2)}
+.sys-col.prob ul{columns:1}
+.sys-col{padding:18px 24px 22px;border-right:1px solid var(--hair-2)}
+.sys-col.talk{border-right:1px solid var(--hair-2)}
+.sys-col.it{border-right:0}
+.sys-col h4{
+  display:flex;align-items:center;gap:8px;margin-bottom:11px;
+  font-size:12px;font-weight:700;letter-spacing:.1em;color:#5D6E82;
+}
+.sys-col h4::before{content:"";width:3px;height:12px;border-radius:2px;background:var(--navy)}
+.sys-col.prob h4::before{background:var(--teal)}
+.sys-col.it h4::before{background:var(--gold)}
+.sys-col ul{margin:0;padding-left:15px;font-size:13.2px;line-height:1.75;color:var(--ink-soft)}
+.sys-col li{margin-bottom:8px}
+.sys-col li:last-child{margin-bottom:0}
+.sys-col li::marker{color:#A8BECF}
+@media(max-width:1080px){
+  .sys-cols{grid-template-columns:1fr}
+  .sys-col{border-right:0;border-bottom:1px solid var(--hair-2);padding:16px 22px 18px}
+  .sys-col:last-child{border-bottom:0}}
+@media(max-width:620px){.sys-head{padding:16px 18px 4px}.sys-intro{font-size:13.6px}}
+
+/* ---------- 系统实录 ---------- */
+.kpi{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:18px}
+.kpi div{
+  position:relative;overflow:hidden;background:#fff;border:1px solid var(--hair);
+  border-radius:var(--r-md);padding:18px 20px 19px;
+}
+.kpi div{border-left:2px solid var(--navy)}
+.kpi b{
+  display:block;font-size:26px;line-height:1.15;font-weight:800;letter-spacing:-.035em;
+  color:var(--navy);font-variant-numeric:tabular-nums;
+}
+.kpi span{display:block;margin-top:7px;font-size:12.2px;color:var(--muted);line-height:1.55}
+.live{
+  background:#fff;border:1px solid var(--hair);border-radius:var(--r-md);overflow:hidden;
+  display:flex;flex-direction:column;transition:box-shadow .25s var(--ease),border-color .25s var(--ease);
+}
+.live:hover{box-shadow:var(--sh-2);border-color:#D5DFEA}
+.live:hover .frame img{transform:scale(1.02)}
+
+/* ---------- 协作分工总览 ---------- */
+.collab{display:grid;grid-template-columns:1fr 1fr;margin-top:20px;overflow:hidden}
+@media(max-width:900px){.collab{grid-template-columns:1fr}}
+.collab-col{padding:22px 26px 24px;border-right:1px solid var(--hair-2)}
+.collab-col:last-child{border-right:0}
+@media(max-width:900px){.collab-col{border-right:0;border-bottom:1px solid var(--hair-2)}.collab-col:last-child{border-bottom:0}}
+.collab-col h3{display:flex;align-items:center;gap:9px;font-size:15px;letter-spacing:-.01em;margin-bottom:14px}
+.collab-col .dot{width:7px;height:7px;border-radius:50%;background:var(--teal);flex:none}
+.collab-col.it .dot{background:var(--gold)}
+.collab-col ul{margin:0;padding:0;list-style:none;font-size:13.3px;line-height:1.78;color:var(--ink-soft)}
+.collab-col li{position:relative;padding-left:15px;margin-bottom:11px}
+.collab-col li:last-child{margin-bottom:0}
+.collab-col li::before{content:"";position:absolute;left:0;top:8px;width:5px;height:5px;border-radius:50%;background:#C3D2E0}
+.collab-col li b{color:var(--navy);font-weight:700}
+@media(max-width:620px){}
+.dist{margin-top:20px;padding:22px 26px}
+.dist h3{font-size:15px;letter-spacing:-.01em}
+.dist .sub{margin:4px 0 16px;font-size:12.3px;color:#76879A}
+.dist-row{
+  display:grid;grid-template-columns:136px 1fr 138px;gap:14px;align-items:center;
+  padding:6px 0;font-size:12.8px;
+}
+.dist-row b{font-weight:600;color:var(--ink-soft)}
+.dist-row .bar{height:6px;border-radius:999px;background:#EFF3F8;overflow:hidden}
+.dist-row .bar i{
+  display:block;height:100%;border-radius:999px;
+  background:linear-gradient(90deg,#17456B,#0E7C86);
+}
+.dist-row .v{text-align:right;color:#8C9CAD;font-size:12px;font-variant-numeric:tabular-nums}
+.note{font-size:12px;color:#76879A;margin-top:16px;line-height:1.75}
+@media(max-width:900px){}
+@media(max-width:820px){.kpi{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){
+  .dist-row{grid-template-columns:88px 1fr 96px;font-size:12px;gap:8px}
+  .dist{padding:18px}}
+
+/* ---------- 截图 / 素材 ---------- */
+.shots{margin-top:34px}
+.shots-hd{display:flex;align-items:baseline;gap:14px;margin-bottom:16px;flex-wrap:wrap}
+.shots-hd h3{font-size:15px}
+.shots-hd span{font-size:12px;color:#76879A}
+.shot{
+  background:#fff;border:1px solid var(--hair);border-radius:var(--r-md);overflow:hidden;
+  display:flex;flex-direction:column;
+}
+.shot-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.shot-grid.two{grid-template-columns:repeat(2,1fr)}
+.shot .frame{aspect-ratio:16/9;background:#F2F5F9;position:relative;overflow:hidden;border-bottom:1px solid var(--hair-2)}
+.shot .frame img{width:100%;height:100%;object-fit:cover;object-position:top center;display:block}
+.shot .frame.empty{
+  display:grid;place-items:center;
+  background:repeating-linear-gradient(135deg,#FAFBFC,#FAFBFC 9px,#F4F6F9 9px,#F4F6F9 18px);
+}
+.shot .frame.empty .ph{
+  text-align:center;font-size:12px;color:#76879A;line-height:1.7;
+  border:1px dashed #CFD9E4;border-radius:8px;padding:10px 14px;background:rgba(255,255,255,.8);
+}
+.shot .cap{padding:12px 14px;font-size:12.8px}
+.shot .cap b{display:block;font-size:13px;letter-spacing:-.01em}
+.shot .cap small{display:block;margin-top:4px;color:var(--muted);font-size:12px;line-height:1.55}
+.shot .cap .tag{margin-top:8px;font-size:12px}
+.shot-strip{display:block;margin:0 0 16px}
+.shot-strip .cap{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.shot-strip .cap b{display:inline}
+.shot-strip .cap small{flex:1;min-width:240px;margin-top:0}
+@media(max-width:860px){.shot-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.shot-grid,.shot-grid.two{grid-template-columns:1fr}}
+
+/* ---------- 经历证明 ---------- */
+.ev-grid{display:grid;gap:10px}
+details.ev{
+  background:#fff;border:1px solid var(--hair);border-radius:var(--r-md);overflow:hidden;
+  transition:border-color .2s var(--ease),box-shadow .2s var(--ease);
+}
+details.ev:hover{border-color:#D5DFEA}
+details.ev[open]{border-color:#C9D8E6;box-shadow:var(--sh-1)}
+details.ev summary{
+  list-style:none;cursor:pointer;padding:17px 22px;display:flex;align-items:center;gap:14px;
+  font-size:14.2px;font-weight:600;color:var(--ink);letter-spacing:-.01em;
+}
+details.ev summary::-webkit-details-marker{display:none}
+.ev-no{
+  flex:none;width:26px;height:26px;border-radius:4px;display:grid;place-items:center;
+  background:transparent;border:1px solid var(--hair);color:var(--muted);
+  font-family:var(--mono);font-size:11.5px;font-weight:600;
+  font-variant-numeric:tabular-nums;transition:.2s var(--ease);
+}
+details.ev[open] .ev-no{background:transparent;border-color:var(--navy);color:var(--navy)}
+.ev-txt{flex:1;min-width:0}
+.ev-txt small{display:block;margin-top:3px;font-weight:500;color:#76879A;font-size:12px;letter-spacing:.06em}
+.ev-arrow{flex:none;color:#A6B6C6;transition:transform .22s var(--ease)}
+details.ev[open] .ev-arrow{transform:rotate(90deg);color:var(--teal)}
+.ev-body{padding:0 22px 20px 60px;font-size:13.8px;color:var(--ink-soft)}
+.ev-body .qa{display:grid;grid-template-columns:58px 1fr;gap:12px;padding:6px 0}
+.ev-body .qa b{color:#76879A;font-weight:600;font-size:12px;letter-spacing:.06em}
+.ev-body .qa span{line-height:1.78}
+@media(max-width:640px){
+  .ev-body{padding-left:22px}
+  .ev-body .qa{grid-template-columns:1fr;gap:1px}}
+
+/* ---------- 时间线 ---------- */
+.timeline{margin-top:34px;background:#fff;border:1px solid var(--hair);border-radius:var(--r-lg);padding:26px 28px}
+.tl{display:grid;grid-template-columns:repeat(4,1fr);position:relative}
+.tl::before{
+  content:"";position:absolute;left:4px;right:4px;top:6px;height:1px;
+  background:linear-gradient(90deg,#D8E2EC,#EDF1F6);
+}
+.tl-item{position:relative;padding:26px 20px 2px 0}
+.tl-item::before{
+  content:"";position:absolute;left:0;top:1px;width:11px;height:11px;border-radius:50%;
+  background:#fff;border:2px solid var(--navy);
+}
+.tl-item:last-child::before{border-color:var(--teal)}
+.tl-item b{display:block;margin-bottom:5px;font-size:12px;letter-spacing:.1em;color:var(--navy)}
+.tl-item span{display:block;font-size:12.8px;color:var(--ink-soft);line-height:1.62}
+@media(max-width:820px){
+  .tl{grid-template-columns:1fr}
+  .tl::before{left:5px;right:auto;top:6px;bottom:6px;width:1px;height:auto}
+  .tl-item{padding:0 0 18px 28px}}
+
+/* ---------- 总结 ---------- */
+.sum-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.sum-card{
+  position:relative;background:#fff;border:1px solid var(--hair);border-radius:var(--r-lg);
+  padding:24px 26px;overflow:hidden;
+}
+.sum-card::before{content:"";position:absolute;left:0;top:0;height:2px;width:100%;background:var(--navy)}
+.sum-card.do::before{background:var(--teal)}
+.sum-card.no::before{background:var(--gold)}
+.sum-card h3{display:flex;align-items:center;gap:9px;margin-bottom:12px;font-size:15.5px}
+.sum-card h3 .dot{width:6px;height:6px;border-radius:50%;background:var(--navy)}
+.sum-card.do h3 .dot{background:var(--teal)}
+.sum-card.no h3 .dot{background:var(--gold)}
+.sum-list{margin:0;padding-left:16px;font-size:13.8px;color:var(--ink-soft);line-height:1.85}
+.sum-list li::marker{color:#A8BECF}
+.sum-list b{color:var(--ink)}
+.ask{
+  position:relative;overflow:hidden;margin-top:20px;padding:30px 32px;border-radius:var(--r-lg);
+  background:linear-gradient(135deg,#0A2033 0%,#123A5A 100%);color:#fff;
+}
+.ask::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:
+    linear-gradient(rgba(255,255,255,.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.06) 1px, transparent 1px);
+  background-size:46px 46px;
+  -webkit-mask-image:radial-gradient(circle at 82% 18%, #000, transparent 70%);
+  mask-image:radial-gradient(circle at 82% 18%, #000, transparent 70%);
+}
+.ask > *{position:relative;z-index:1}
+.ask h3{font-size:18px;color:#fff;margin-bottom:9px;letter-spacing:-.02em}
+.ask p{margin:0;color:#A9C2D6;font-size:14px;max-width:66ch}
+.ask .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.ask .row span{
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);
+  padding:5px 12px;border-radius:999px;font-size:12px;color:#D7E6F2;
+}
+.todo{
+  margin-top:18px;background:#FFFCF6;border:1px solid #F0E0C2;border-left:3px solid var(--gold);
+  border-radius:var(--r-md);padding:22px 26px;
+}
+.todo h3{font-size:14.5px;color:#7A5310;margin-bottom:10px}
+.todo ul{margin:0;padding-left:16px;font-size:13.2px;color:#6B5330;line-height:1.85}
+.todo li::marker{color:#D9B267}
+
+/* ---------- 页脚 ---------- */
+footer{padding:34px 0 46px;border-top:1px solid var(--hair);background:#fff}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:12px;color:#76879A}
+footer a{color:#76879A}
+footer a:hover{color:var(--navy)}
+.to-top{
+  position:fixed;right:24px;bottom:24px;width:40px;height:40px;border-radius:50%;
+  border:1px solid var(--hair);background:#fff;color:var(--ink-soft);cursor:pointer;
+  box-shadow:var(--sh-1);font-size:14px;display:none;place-items:center;z-index:70;
+  transition:.2s var(--ease);
+}
+.to-top.on{display:grid}
+.to-top:hover{color:var(--navy);border-color:#C6D2DF;box-shadow:var(--sh-2)}
+
+
+/* ============================================================
+   REBRAND · 报表式版式
+   ============================================================ */
+body{font-size:16px;line-height:1.8;background:var(--bg)}
+section{padding:88px 0}
+section + section{border-top:1px solid var(--line, var(--hair))}
+
+/* 每节：左索引 + 右内容 */
+.sec-head{
+  display:grid;grid-template-columns:58px minmax(0,1fr);
+  column-gap:26px;row-gap:0;align-items:start;max-width:none;
+  margin-bottom:44px;padding-top:26px;border-top:1px solid var(--hair);
+}
+.sec-head .kicker{
+  grid-column:1;grid-row:1 / span 2;padding-top:7px;
+  display:flex;flex-direction:column;align-items:flex-start;gap:10px;
+  margin:0;font-size:12px;letter-spacing:.14em;color:var(--muted);
+  font-weight:600;line-height:1.55;
+}
+.sec-head .kicker .idx{
+  min-width:0;height:auto;padding:0;border-radius:0;background:none;color:var(--navy);
+  font-family:var(--mono);font-size:12.5px;font-weight:600;letter-spacing:.06em;
+}
+.sec-head h2{grid-column:2;grid-row:1}
+.sec-head p{grid-column:2;grid-row:2;margin:16px 0 0;font-size:15.5px;line-height:1.82;max-width:68ch;color:var(--ink-soft)}
+h2{font-size:clamp(26px,2.9vw,36px);line-height:1.24;letter-spacing:-.032em}
+@media(max-width:900px){
+  .sec-head{grid-template-columns:1fr;row-gap:14px}
+  .sec-head .kicker{grid-row:auto;flex-direction:row;align-items:center;gap:10px}
+  .sec-head h2,.sec-head p{grid-column:1;grid-row:auto}
+  .sec-head p{margin-top:0}}
+
+/* 首屏 */
+.hero{padding:92px 0 76px}
+.hero h1{font-size:clamp(27px,2.95vw,42px);line-height:1.22;letter-spacing:-.03em;font-weight:800}
+.hero-lead{margin-top:22px;font-size:17px;line-height:1.85;max-width:56ch}
+.hero-meta{margin-top:34px;padding-top:18px;border-top:1px solid var(--hair)}
+.chip{font-size:12px;letter-spacing:.1em;color:var(--muted);padding:0 22px}
+.chip b{font-family:var(--mono);font-size:15px;letter-spacing:0;margin-top:6px}
+.pos{margin-top:44px;gap:34px}
+.pos div{border-top:1px solid var(--ink);padding-top:16px}
+.pos b{font-size:13.5px;letter-spacing:.06em;margin-bottom:7px}
+.pos p{font-size:13.2px;line-height:1.75}
+
+/* 能力档案：去卡片化 */
+.facts{background:transparent;border:0;border-top:1px solid var(--ink);border-radius:0}
+.facts-hd{padding:14px 0 12px;background:transparent;border-bottom:1px solid var(--hair);font-size:12px;letter-spacing:.16em}
+.facts dl{padding:0}
+.facts .row{grid-template-columns:82px 1fr;padding:12px 0;font-size:13.4px;border-bottom:1px solid var(--hair-2)}
+.facts dt{font-size:12px;letter-spacing:.08em;color:var(--muted)}
+
+/* 深色数据带：改墨色，数字用等宽 */
+.band{background:var(--navy-deep);padding:52px 0}
+.band-kicker{font-family:var(--mono);font-size:12px;letter-spacing:.14em}
+.band-nums b{font-family:var(--mono);font-size:42px;letter-spacing:-.035em}
+.band-nums span{font-size:12px;letter-spacing:.1em}
+
+/* 卡片收一点 */
+.card{border-radius:var(--r-lg)}
+.panel{border-radius:var(--r-lg)}
+.tab,.btn-print,.live-play{border-radius:var(--r-sm)}
+.tag{border-radius:4px;letter-spacing:.06em}
+
+/* 元信息一律等宽 */
+.sys-txt em,.live-hd span,.sys-meta,.tl-item b,.dist-row .v,.kpi b,
+.rl b,.shot .cap .tag,.case-top .ver{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.sys-txt em,.sys-meta{letter-spacing:0;font-size:12px}
+
+
+@media(max-width:900px){
+  .sec-head{padding-top:20px;margin-bottom:32px}
+  h2{font-size:25px;line-height:1.3}
+  .sec-head p{font-size:14.6px}}
+@media(max-width:620px){
+  .hero{padding:46px 0 44px}
+  .hero h1{font-size:24px;line-height:1.42;letter-spacing:-.02em}
+  .hero h1 br{display:none}
+  .hero-lead{font-size:15.5px;line-height:1.8;margin-top:18px}
+  .hero-meta{margin-top:26px}
+  .pos{margin-top:30px;gap:22px}
+  section{padding:60px 0}
+  .band{padding:38px 0}
+  .band-nums b{font-size:34px}}
+
+
+/* ============================================================
+   DARK · 控制台配色（覆盖各处硬编码浅色）
+   ============================================================ */
+::selection{background:rgba(76,224,195,.28);color:#04120F}
+:focus-visible{outline:2px solid var(--navy);outline-offset:3px}
+
+/* 顶栏 */
+.topbar{background:rgba(10,13,16,.78);border-bottom:1px solid var(--hair)}
+.brand i{background:linear-gradient(145deg,#123B36,#06100F);color:var(--navy);box-shadow:inset 0 0 0 1px rgba(76,224,195,.35)}
+.brand small{color:#5E6B76}
+.nav a{color:#94A2AD}
+.nav a:hover{background:rgba(255,255,255,.05);color:var(--ink)}
+.nav a.on{color:var(--navy)}
+.nav a.on::after{background:var(--navy);box-shadow:0 0 10px rgba(76,224,195,.7)}
+.btn-print{background:transparent;border-color:#2A343D;color:#A9B6C2}
+.btn-print:hover{border-color:var(--navy);color:var(--navy);box-shadow:none}
+
+/* 首屏：界面墙做背景 */
+.hero{background:transparent;border-bottom:1px solid var(--hair)}
+.hero::before{
+  background:url("assets/hero-wall.jpg?v=1202") center 0/cover no-repeat;
+  opacity:.10;filter:grayscale(.5) contrast(1.05) blur(3px);
+  -webkit-mask-image:linear-gradient(to bottom,rgba(0,0,0,1) 0%,rgba(0,0,0,.55) 45%,transparent 82%);
+  mask-image:linear-gradient(to bottom,rgba(0,0,0,1) 0%,rgba(0,0,0,.55) 45%,transparent 82%);
+  transform:scale(1.06);transform-origin:50% 30%;
+  animation:wallDrift 54s ease-in-out infinite alternate;
+}
+@keyframes wallDrift{
+  from{transform:scale(1.06) translate3d(0,0,0)}
+  to{transform:scale(1.13) translate3d(-2.2%,-1.4%,0)}
+}
+@media(prefers-reduced-motion:reduce){.hero::before{animation:none}}
+.hero::after{
+  background-image:linear-gradient(to right,rgba(255,255,255,.045) 1px,transparent 1px);
+  -webkit-mask-image:linear-gradient(to bottom,rgba(0,0,0,.7),transparent 66%);
+  mask-image:linear-gradient(to bottom,rgba(0,0,0,.7),transparent 66%);
+}
+.hero h1{color:var(--ink)}
+.hero h1 em{color:var(--navy)}
+.hero h1 em::after{background:rgba(76,224,195,.6);bottom:-.1em;height:.055em;border-radius:0;left:0;right:0}
+.hero-lead{color:#B4C1CC}
+.hero-meta,.chip{border-color:var(--hair)}
+.chip{color:#7B8994}
+.chip b{color:var(--ink)}
+
+/* 概览：规格表 */
+.facts{border-top:1px solid rgba(255,255,255,.28)}
+.facts-hd{border-bottom:1px solid var(--hair);color:#7B8994}
+.facts .row{border-bottom:1px solid var(--hair-2)}
+.facts dt{color:#6E7C87}
+.facts dd{color:#C3CFD9}
+.pos div{border-top:1px solid rgba(255,255,255,.22)}
+.pos b{color:var(--ink)}
+.pos p{color:#8B99A4}
+
+/* 章节线 */
+.sec-head{border-top:1px solid var(--hair)}
+.sec-head .kicker .idx,.idx{color:var(--navy)}
+.sec-head p{color:#9FADB8}
+
+/* 数据带 */
+.band{background:var(--navy-deep);border-top:1px solid var(--hair);border-bottom:1px solid var(--hair)}
+.band-nums b{color:#fff;text-shadow:0 0 24px rgba(76,224,195,.25)}
+.band-nums span{color:#7B8994}
+.band-kicker{color:var(--navy)}
+.band-kicker::before{background:var(--navy);box-shadow:0 0 8px rgba(76,224,195,.8)}
+.band-lead p{color:#8B99A4}
+
+/* 标签页 / 卡片 */
+.card,.panel,.sys-panel,.sys-switch .sys-panel{background:var(--card);border-color:var(--hair)}
+.tab{background:transparent;border-color:#2A343D;color:#A9B6C2}
+.tab span{color:#6E7C87}
+.tab:hover{border-color:#3C4A55;color:var(--ink)}
+.tab[aria-selected="true"]{background:rgba(76,224,195,.10);border-color:rgba(76,224,195,.85);color:var(--navy);box-shadow:inset 0 0 0 1px rgba(76,224,195,.25)}
+.tab[aria-selected="true"] span{color:rgba(76,224,195,.55)}
+.tag{background:rgba(255,255,255,.07);color:#C3CFD9}
+.tbd{background:var(--gold-soft);border-color:rgba(240,176,60,.35);color:var(--gold)}
+.hl{color:var(--navy)}
+
+/* 案例卡 */
+.case-top{background:transparent;border-bottom:1px solid var(--hair)}
+.case-top .ver{color:#6E7C87}
+.cellfield{border-bottom:1px solid var(--hair-2);border-right:1px solid var(--hair-2)}
+.cellfield p,.cellfield ul{color:#B4C1CC}
+.ftitle{color:#7B8994}
+.ftitle i{background:#3A4651;box-shadow:none}
+.resultbox{background:rgba(255,255,255,.03);border-color:var(--hair-2)}
+.rl{border-bottom:1px dashed #26303A}
+.rl b{color:#6E7C87}
+.rl span{color:#B4C1CC}
+.rl span b{color:var(--navy)}
+.src{color:#5F6C77}
+.capability{background:linear-gradient(90deg,rgba(76,224,195,.10),rgba(76,224,195,.02));color:#A7EDE0;border-left-color:var(--navy)}
+.capability b{color:#D6FBF2}
+
+/* 能力表 */
+.sys-table{background:var(--card);border-color:var(--hair)}
+.sys-table th{background:rgba(255,255,255,.035);border-bottom:1px solid var(--hair);color:#7B8994}
+.sys-table td{border-bottom:1px solid var(--hair-2);color:#B4C1CC}
+.sys-table tbody tr:hover{background:rgba(255,255,255,.03)}
+.sys-name{color:var(--ink)}
+.sys-name + em{color:#6E7C87}
+.mine{color:#8FE9D8}
+.boundary{color:#D9AE6A}
+.boundary b{color:var(--gold)}
+.legend{color:#6E7C87}
+
+/* 实录 */
+.kpi div{background:var(--card);border-color:var(--hair);border-left:1px solid #2C3742}
+.kpi b{color:#F2F7FA}
+.kpi span{color:#7B8994}
+.sys-item{color:#B4C1CC}
+.sys-item:hover{background:rgba(255,255,255,.04)}
+.sys-item.is-on{background:rgba(76,224,195,.07);border-color:rgba(76,224,195,.45);box-shadow:none}
+.sys-txt b{color:#C3CFD9}
+.sys-item.is-on .sys-txt b{color:var(--navy)}
+.sys-no{background:rgba(255,255,255,.06);color:#7B8994}
+.sys-item.is-on .sys-no{background:rgba(76,224,195,.18);color:var(--navy)}
+.sys-media,.sys-media video{background:#05070A}
+.sys-head{border-color:var(--hair)}
+.sys-tag{background:var(--teal-soft);color:var(--navy)}
+.sys-meta{color:#6E7C87}
+.sys-intro{color:#B4C1CC}
+.sys-cols{border-top:1px solid var(--hair)}
+.sys-col{border-right:1px solid var(--hair-2);border-bottom:1px solid var(--hair-2)}
+.sys-col h4{color:#7B8994}
+.sys-col h4::before{background:#3A4651}
+.sys-col ul{color:#A9B6C2}
+.sys-col li::marker{color:#3C4A55}
+.sys-play{background:rgba(5,7,10,.18)}
+.sys-play:hover{background:rgba(5,7,10,.3)}
+.sys-play .pill{background:rgba(6,12,12,.72);border-color:rgba(76,224,195,.35)}
+.sys-play i{background:var(--navy);color:#04120F}
+
+/* 图片框 / 过程材料 */
+.shot{background:var(--card);border-color:var(--hair)}
+.shot .frame,.live .frame{background:#0E1317;border-bottom:1px solid var(--hair-2)}
+.shot .frame.empty{background:repeating-linear-gradient(135deg,#0E1317,#0E1317 9px,#121A20 9px,#121A20 18px)}
+.shot .frame.empty .ph{border-color:#2C3742;background:rgba(255,255,255,.02);color:#7B8994}
+.shot .cap small{color:#7B8994}
+
+/* 使用分布 */
+.dist{background:var(--card)}
+.dist .sub{color:#6E7C87}
+.dist-row b{color:#C3CFD9}
+.dist-row .bar{background:rgba(255,255,255,.07)}
+.dist-row .bar i{background:linear-gradient(90deg,#1F7F73,var(--navy))}
+.dist-row .v{color:#7B8994}
+.note{color:#6E7C87}
+
+/* 折叠 */
+details.ev{background:var(--card);border-color:var(--hair)}
+details.ev:hover{border-color:#2C3742}
+details.ev[open]{border-color:rgba(76,224,195,.4);box-shadow:none}
+details.ev summary{color:var(--ink)}
+.ev-no{background:transparent;border-color:#2C3742;color:#7B8994}
+details.ev[open] .ev-no{background:transparent;border-color:var(--navy);color:var(--navy)}
+.ev-txt small{color:#6E7C87}
+.ev-arrow{color:#4A5865}
+.ev-body{color:#B4C1CC}
+.ev-body .qa b{color:#6E7C87}
+
+/* 时间线 */
+.timeline{background:var(--card);border-color:var(--hair)}
+.tl::before{background:linear-gradient(90deg,#2C3742,#1A222A)}
+.tl-item::before{background:#0A0D10;border-color:var(--navy)}
+.tl-item:last-child::before{border-color:#F0B03C}
+.tl-item b{color:var(--navy)}
+.tl-item span{color:#A9B6C2}
+
+/* 总结 */
+.sum-card{background:var(--card);border-color:var(--hair)}
+.sum-card::before{background:var(--blue)}
+.sum-card.do::before{background:#2FD3B8}
+.sum-card.no::before{background:#F0B03C}
+.sum-card h3{color:var(--ink)}
+.sum-card h3 .dot{background:var(--blue)}
+.sum-card.do h3 .dot{background:#2FD3B8}
+.sum-card.no h3 .dot{background:#F0B03C}
+.sum-list{color:#A9B6C2}
+.sum-list b{color:var(--ink)}
+.sum-list li::marker{color:#3C4A55}
+.ask{background:linear-gradient(135deg,#08120F 0%,#0D2320 55%,#0A1A24 100%);border:1px solid rgba(76,224,195,.18)}
+.ask::before{background-image:linear-gradient(rgba(76,224,195,.10) 1px,transparent 1px),linear-gradient(90deg,rgba(76,224,195,.10) 1px,transparent 1px)}
+.ask h3{color:#fff}
+.ask p{color:#9FCFC4}
+.ask .row span{background:rgba(76,224,195,.08);border-color:rgba(76,224,195,.25);color:#BFEFE4}
+.todo{background:rgba(240,176,60,.06);border-color:rgba(240,176,60,.22);border-left-color:var(--gold)}
+.todo h3{color:var(--gold)}
+.todo ul{color:#C8B48C}
+.todo li::marker{color:#8A6B3C}
+
+/* 页脚 / 回到顶部 */
+footer{background:transparent;border-top:1px solid var(--hair)}
+footer .wrap,footer a{color:#6E7C87}
+footer a:hover{color:var(--navy)}
+.to-top{background:var(--card);border-color:var(--hair);color:#A9B6C2}
+.to-top:hover{color:var(--navy);border-color:var(--navy);box-shadow:0 0 24px -6px rgba(76,224,195,.4)}
+
+/* 滚动条 */
+*{scrollbar-color:#2C3742 transparent}
+
+
+/* ---------- 项目价值 ---------- */
+.values{list-style:none;margin:0;padding:0;border-top:1px solid var(--hair)}
+.values li{
+  display:grid;grid-template-columns:212px minmax(0,1fr);gap:34px;
+  padding:26px 0;border-bottom:1px solid var(--hair-2);
+}
+.v-h b{display:block;font-size:15.5px;color:var(--ink);letter-spacing:-.01em}
+.v-h span{display:block;margin-top:7px;font-size:12.5px;line-height:1.65;color:var(--muted)}
+.v-b p{margin:0;font-size:14.2px;line-height:1.82;color:var(--ink-soft);max-width:66ch}
+.v-m{
+  display:block;margin-top:14px;padding-left:14px;
+  border-left:2px solid rgba(76,224,195,.6);
+  font-size:13px;line-height:1.85;color:#B4C1CC;
+}
+.v-m b{font-family:var(--mono);font-size:19px;font-weight:700;color:var(--navy);letter-spacing:-.02em}
+.v-m em{
+  display:inline-block;vertical-align:1px;
+  font-style:normal;font-size:11.5px;color:#6E7C87;
+  border:1px solid var(--hair);border-radius:4px;padding:1px 7px;margin-left:4px;
+}
+@media(max-width:820px){
+  .values li{grid-template-columns:1fr;gap:12px;padding:22px 0}
+  .v-h span{margin-top:5px}
+  .v-m{font-size:12.5px}
+}
+
+/* ---------- 联系方式 ---------- */
+.contact{
+  display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;padding-top:20px;
+  border-top:1px solid rgba(76,224,195,.18);
+}
+.contact a{
+  display:inline-flex;align-items:center;gap:8px;
+  font-family:var(--mono);font-size:13px;letter-spacing:.02em;
+  color:var(--navy);text-decoration:none;border:1px solid rgba(76,224,195,.4);
+  border-radius:6px;padding:7px 14px;transition:.18s var(--ease);
+}
+.contact a:hover{background:rgba(76,224,195,.1);border-color:var(--navy)}
+.contact a:first-child{background:var(--navy);color:#04120F;border-color:var(--navy);font-weight:600}
+.contact a:first-child:hover{background:#5CEBD0;border-color:#5CEBD0}
+footer .wrap a{color:#8F9CA8;text-decoration:none;font-family:var(--mono);font-size:12px}
+footer .wrap a:hover{color:var(--navy)}
+
+
+/* ---------- 案例：结果先行 ---------- */
+.case-impact{
+  display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;
+  padding:15px 26px;border-top:1px solid var(--hair);
+  background:linear-gradient(90deg,rgba(76,224,195,.07),rgba(76,224,195,0) 62%);
+}
+.case-impact b{
+  flex:none;font-size:11.5px;font-weight:700;letter-spacing:.16em;color:var(--navy);
+  padding-left:10px;border-left:2px solid var(--navy);line-height:1.2;
+}
+.case-impact span{
+  font-size:13.4px;line-height:1.75;color:#C3CFD9;font-variant-numeric:tabular-nums;
+}
+@media(max-width:700px){
+  .case-impact{padding:13px 18px;gap:9px}
+  .case-impact span{font-size:12.8px}
+}
+
+
+/* 企业微信工作台：横向大卡 */
+.shot.wide{
+  grid-column:1 / -1;display:grid;grid-template-columns:1.12fr .88fr;
+  align-items:center;gap:30px;padding:18px;
+}
+.shot.wide .frame{aspect-ratio:16/9;border-bottom:0;border-radius:var(--r-md);border:1px solid var(--hair)}
+.shot.wide .frame img{object-fit:cover;object-position:top left}
+.shot.wide .cap{padding:0}
+.shot.wide .cap b{display:block;font-size:15px;color:var(--ink);margin-bottom:9px;letter-spacing:-.01em}
+.shot.wide .cap small{font-size:13.4px;line-height:1.85;color:var(--ink-soft)}
+.shot.wide .cap .tag{margin-top:13px}
+@media(max-width:900px){
+  .shot.wide{grid-template-columns:1fr;gap:16px;padding:14px}
+}
+
+
+/* 可运行副本 */
+.demos{margin-top:28px;border-top:1px solid var(--hair);padding-top:22px}
+.demos-hd{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:4px}
+.demos-hd h3{font-size:15.5px;color:var(--ink);letter-spacing:-.01em}
+.demos-hd span{font-size:12.5px;color:var(--muted)}
+.demo-list{list-style:none;margin:8px 0 0;padding:0}
+.demo-list li{
+  display:grid;grid-template-columns:168px minmax(0,1fr) auto;gap:18px;align-items:baseline;
+  padding:13px 0;border-bottom:1px solid var(--hair-2);
+}
+.demo-list b{font-size:13.8px;color:var(--ink);font-weight:700}
+.demo-list span{font-size:13px;line-height:1.7;color:var(--ink-soft)}
+.demo-link{
+  font-family:var(--mono);font-size:12.5px;letter-spacing:.02em;text-decoration:none;
+  color:var(--navy);border:1px solid rgba(76,224,195,.35);border-radius:6px;
+  padding:5px 12px;white-space:nowrap;transition:.18s var(--ease);
+  background:none;cursor:pointer;font-weight:400;
+}
+.demo-link:hover{background:rgba(76,224,195,.1);border-color:var(--navy)}
+.demo-link.live{background:var(--navy);color:#04120F;border-color:var(--navy);font-weight:700}
+.demo-link.live:hover{background:#5CEBD0;border-color:#5CEBD0}
+.demos-note{margin-top:12px;font-size:12px;color:var(--muted)}
+.demo-meta{font-family:var(--mono);font-size:11.5px;letter-spacing:0;color:var(--muted);white-space:nowrap;font-style:normal}
+
+/* 在线试用弹层 */
+.trial{position:fixed;inset:0;z-index:80;display:grid;place-items:center;padding:18px}
+.trial[hidden]{display:none}
+.trial-bg{position:absolute;inset:0;background:rgba(4,6,9,.78);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.trial-box{
+  position:relative;width:min(640px,100%);max-height:88vh;overflow:auto;
+  background:#0F1419;border:1px solid #2A343D;border-radius:16px;padding:24px 24px 20px;
+  box-shadow:0 40px 90px -40px #000;
+}
+.trial-hd{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:8px}
+.trial-hd b{font-size:15.5px;color:var(--ink)}
+.trial-x{background:none;border:0;color:var(--muted);font-size:15px;cursor:pointer;padding:4px 6px}
+.trial-x:hover{color:var(--ink)}
+.trial-sub{font-size:12.5px;line-height:1.75;color:var(--muted);margin-bottom:18px}
+.trial-row{display:grid;grid-template-columns:1.15fr 1fr auto;gap:10px;align-items:stretch}
+.trial-drop{
+  display:flex;flex-direction:column;justify-content:center;gap:3px;
+  border:1px dashed #2E3944;border-radius:10px;padding:9px 12px;cursor:pointer;
+  transition:border-color .18s var(--ease),background .18s var(--ease);
+}
+.trial-drop:hover{border-color:rgba(76,224,195,.5);background:rgba(76,224,195,.04)}
+.trial-drop span{font-size:12px;color:var(--ink-soft)}
+.trial-drop b{font-size:11.5px;font-family:var(--mono);color:var(--muted);font-weight:400;
+  max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.trial-row input[type=password]{
+  background:#0A0E12;border:1px solid #2A343D;border-radius:10px;color:var(--ink);
+  font:inherit;font-size:13px;padding:9px 12px;min-width:0;
+}
+.trial-row input[type=password]:focus{outline:2px solid rgba(76,224,195,.3);border-color:var(--navy)}
+.trial-act{
+  font:inherit;font-size:13px;font-weight:700;padding:9px 16px;border-radius:10px;border:0;
+  background:var(--navy);color:#04120F;cursor:pointer;white-space:nowrap;
+}
+.trial-act:hover{background:#5CEBD0}
+.trial-act.ghost{background:transparent;color:var(--navy);border:1px solid rgba(76,224,195,.45)}
+.trial-act.ghost:hover{background:rgba(76,224,195,.1)}
+.trial-sep{height:1px;background:#1E262E;margin:16px 0}
+.trial-msg{margin-top:12px;font-size:12.5px;font-family:var(--mono);color:var(--muted);min-height:18px}
+.trial-msg.ok{color:var(--navy)}
+.trial-msg.bad{color:#FF8080}
+@media(max-width:760px){
+  .trial-row{grid-template-columns:1fr;gap:8px}
+  .trial-act{width:100%}
+  .trial-box{padding:18px 16px 16px}
+}
+@media(max-width:720px){
+  .demo-list li{grid-template-columns:1fr auto;row-gap:6px}
+  .demo-list span{grid-column:1 / -1;order:3}
+}
+
+
+.demo-act{display:flex;flex-direction:column;align-items:flex-end;gap:5px}
+.demo-src{font-family:var(--mono);font-size:11.5px;color:var(--muted);text-decoration:none;
+  border-bottom:1px solid transparent;transition:.18s var(--ease)}
+.demo-src:hover{color:var(--navy);border-bottom-color:var(--navy)}
+
+/* ---------- 打印 ---------- */
+@media print{
+  :root{--bg:#fff;--card:#fff;--ink:#111;--ink-soft:#333;--muted:#666;--hair:#DADDE2;--hair-2:#ECEEF2;
+        --navy:#0B4F5C;--navy-2:#12314A;--navy-deep:#0D2B45;--teal:#0B6B63;--gold:#7A5310;--blue:#1C4A6B}
+  body{background:#fff!important;color:#111!important}
+  .hero{background:#fff!important}
+  .hero::before{display:none!important}
+  .hero h1{color:#111!important}
+  .hero h1 em{color:#0B4F5C!important}
+  .hero-lead{color:#333!important}
+  .topbar{background:#fff!important;position:static!important;
+    -webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+  .progress,.to-top,.trial{display:none!important}
+  .band{background:#0D2B45!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .band-kicker{color:#8FE3D3!important}
+  .band-kicker::before{background:#8FE3D3!important}
+  .band-lead p{color:#C9DCE8!important}
+  .band-nums b,.band-nums span{color:#fff!important}
+  .chip{color:#4A5763!important} .chip b{color:#111!important}
+  .resultbox{background:#F7F8FA!important;border-color:#E5E7EB!important}
+  .capability{background:#EAF5F6!important;color:#0A4E55!important;border-left-color:#0B6B63!important}
+  .capability b{color:#07454B!important}
+  .tag{background:#EFF3F7!important;color:#12314A!important}
+  .tbd{background:#FBF3E2!important;border-color:#E5C98F!important;color:#7A5310!important}
+  .sys-table{background:#fff!important;border-color:#DADDE2!important}
+  .sys-table th{background:#F7F8FA!important;color:#6B767F!important}
+  .sys-table td{border-bottom:1px solid #ECEEF2!important;color:#333!important}
+  .sys-table tbody tr:hover{background:transparent!important}
+  .sys-name{color:#111!important}
+  .sys-name + em,.sys-meta,.sys-txt em{color:#767F88!important}
+  .shot .frame,.live .frame{background:#F2F5F9!important}
+  .card,.panel,.sys-panel,.sys-table,.timeline,.shot,.dist,.sum-card,details.ev,.kpi div,.collab{
+    background:#fff!important;border-color:#DADDE2!important;box-shadow:none!important}
+  .sys-media,.sys-media video{background:#fff!important}
+  .sys-item.is-on{background:#F7F8FA!important;border-color:#DADDE2!important}
+  .sys-intro,.sys-col ul,.cellfield p,.cellfield ul,.ev-body,.sum-list,.facts dd,.pos p,
+  .case-top p,.sys-body p{color:#333!important}
+  .kpi b{color:#12314A!important}
+  .ask{background:#0D2B45!important}
+  .ask h3{color:#fff!important} .ask p{color:#C9DCE8!important}
+  .todo{background:#FFFCF6!important;border-color:#F0E0C2!important}
+  .todo h3{color:#7A5310!important} .todo ul{color:#6B5330!important}
+  .tl::before{background:#E3E7EE!important}
+  .tl-item::before{background:#fff!important;border-color:#12314A!important}
+  .values li{border-bottom:1px solid #ECEEF2!important}
+  .v-h span{color:#6B767F!important}
+  .v-b p{color:#333!important}
+  .v-m{color:#333!important;border-left-color:#0B6B63!important}
+  .v-m b{color:#0B4F5C!important}
+  .contact{border-top-color:#DADDE2!important}
+  .contact a{color:#0B4F5C!important;border-color:#C9D2DA!important}
+  .demo-list li{border-bottom:1px solid #ECEEF2!important}
+  .demo-list b{color:#111!important} .demo-list span{color:#333!important}
+  .demo-link{color:#0B4F5C!important;border-color:#C9D2DA!important}
+  .demo-link.live{background:#0B4F5C!important;color:#fff!important}
+  .demo-src{color:#0B4F5C!important}
+  .shot.wide .frame{border-color:#DADDE2!important}
+  .shot.wide .cap b{color:#111!important} .shot.wide .cap small{color:#333!important}
+  .case-impact{background:#F3F8F8!important;border-top:1px solid #DADDE2!important}
+  .case-impact b{color:#0B4F5C!important;border-left-color:#0B4F5C!important}
+  .case-impact span{color:#333!important}
+}
+
+@media print{
+  .topbar,.to-top,.tabs,.progress{display:none!important}
+  body{background:#fff;font-size:10.8pt}
+  .hero::before,.hero::after,.band::before,.ask::before{display:none!important}
+  section{padding:20px 0;break-inside:avoid}
+  .panel{display:block!important;break-inside:avoid}
+  .sys-panel{display:block!important;break-inside:avoid}
+  .sys-list{display:none!important}
+  .sys-switch{grid-template-columns:1fr!important}
+  details.ev{break-inside:avoid}
+  details.ev .ev-body{display:block!important}
+  .card,.shot,.sys-table,.timeline,.live{box-shadow:none!important}
+  .band{background:#0D2B45!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .band-kicker{color:#8FE3D3!important}
+  .band-kicker::before{background:#8FE3D3!important}
+  .band-lead p{color:#C9DCE8!important}
+  .band-nums b,.band-nums span{color:#fff!important}
+  .chip{color:#4A5763!important} .chip b{color:#111!important}}
+@media (prefers-reduced-motion: reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="progress"><i id="scrollBar"></i></div>
+  <div class="wrap">
+    <a class="brand" href="#top"><i>Z</i> 张梓聪 <small>PORTFOLIO · 案例版</small></a>
+    <nav class="nav">
+      <a href="#overview">概览</a>
+      <a href="#cases">项目案例</a>
+      <a href="#live">系统实录</a>
+      <a href="#systems">系统能力</a>
+      <a href="#value">项目价值</a>
+      <a href="#evidence">经历证明</a>
+      <a href="#summary">总结</a>
+    </nav>
+    <button class="btn-print" onclick="window.print()"><span class="p-full">打印 / 存为 PDF</span><span class="p-mini">PDF</span></button>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ============ 1. 概览 ============ -->
+<section class="hero" id="overview">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>把部门里<em>重复发生的事</em>，<br>做成一套能长期运行的系统。</h1>
+      <p class="hero-lead">
+        我是张梓聪，2026 年 7 月起在一家医疗器械企业的医学部，负责内部数字化工具的规划与建设。
+        部门业务可以分成两类：一类是规则清晰、重复度高的运营事务（资源预约、工时填报、资质与名单核对），
+        另一类更依赖专业判断（文献检索与整理、对外文件流转）。我把前者沉淀为系统、后者做成辅助工具。
+      </p>
+      <p class="hero-lead">
+        一个统一入口承载 7 个垂直应用，工作覆盖需求梳理、产品设计、前后端实现，到部署上线、文档培训与持续迭代的完整链路。
+        这套方法并不限于医疗场景——凡是「规则明确、重复发生、参与人多」的部门事务，都可以按同样思路低成本落地。
+      </p>
+      <div class="hero-meta">
+        <span class="chip">在线系统 <b>7 个</b></span>
+        <span class="chip">形态 <b>B/S + 桌面端</b></span>
+        <span class="chip">领域 <b>医学部垂直业务</b></span>
+      </div>
+
+      <div class="pos">
+        <div><b>垂直</b><p>规则从业务里长出来，而不是套模板：报名场次与合格线双重校验、资源占用后的冷却时间、按项目分摊的工时比例——同类约束换个行业依然成立。</p></div>
+        <div><b>跨系统</b><p>平台负责入口与身份，工具只管业务；与企业 IT 在服务器、网络、统一认证上协同落地，新工具接入不改平台代码。</p></div>
+        <div><b>闭环</b><p>每条反馈都走完“复现→根因→修复→回归测试→版本记录”，改坏一处就有用例变红。</p></div>
+      </div>
+    </div>
+
+    <aside class="facts">
+      <div class="facts-hd">能力档案</div>
+      <dl>
+        <div class="row"><dt>角色</dt><dd>需求汇总 → 设计 → 开发 → 测试 → 上线运维，全部独立完成；<b>测试环节寻求同事协助</b>。</dd></div>
+        <div class="row"><dt>技术栈</dt><dd>Python / Flask / SQLite / HTML·CSS·JS / Playwright / PyInstaller</dd></div>
+        <div class="row"><dt>AI 能力</dt><dd>大模型翻译、语音识别、内容安全机审（均已在流程中运行）</dd></div>
+        <div class="row"><dt>工程约定</dt><dd>改动必写测试 · 版本永久归档 · 增量同步 · 可一键回退</dd></div>
+        <div class="row"><dt>交付物</dt><dd>在线系统、企业微信工作台应用、桌面 exe、使用指引、部署脚本、信任证书交付包</dd></div>
+        <div class="row"><dt>运行数据</dt><dd>2026-10-15 起累计 <b>2,409 次</b>使用会话、<b>1,460 个</b>登记账号；近 30 天 <b>935</b> 个独立使用者</dd></div>
+        <div class="row"><dt>任职</dt><dd>2026.07 — 2027.01 · 医学部内部工具建设</dd></div>
+      </dl>
+    </aside>
+  </div>
+</section>
+
+<!-- ============ 数据带 ============ -->
+<section class="band" aria-label="关键数据">
+  <div class="wrap">
+    <div class="band-lead">
+      <div class="band-kicker">2026.10 — 2026.12 · 生产环境</div>
+      <p>七个系统同一天在线，以下数字全部取自平台的真实使用记录。</p>
+    </div>
+    <div class="band-nums">
+      <div><b>7</b><span>在线系统</span></div>
+      <div><b>2,409</b><span>使用会话</span></div>
+      <div><b>1,460</b><span>登记账号</span></div>
+      <div><b>428</b><span>自动化测试</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 2. 项目案例 ============ -->
+<section id="cases">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker"><span class="idx">01</span></div>
+      <h2>同一套结构，拆解每个案例</h2>
+      <p>业务目标、起点问题、我的角色、解决思路、关键成果、能力沉淀——六个字段在四个案例里口径一致，可横向对比。切换标签查看；成果一栏只写可核实的事实，暂时拿不到的数字用占位符标注。</p>
+    </div>
+
+    <div class="tabs" role="tablist" aria-label="项目案例切换">
+      <button class="tab" role="tab" id="tab-1" aria-controls="case-1" aria-selected="true" data-case="1">SKILL 平台 <span>主线</span></button>
+      <button class="tab" role="tab" id="tab-2" aria-controls="case-2" aria-selected="false" data-case="2">床位预约系统 <span>使用量最高</span></button>
+      <button class="tab" role="tab" id="tab-3" aria-controls="case-3" aria-selected="false" data-case="3">文献辅助助手 <span>AI 提效</span></button>
+      <button class="tab" role="tab" id="tab-4" aria-controls="case-4" aria-selected="false" data-case="4">在线问卷 <span>反馈闭环</span></button>
+    </div>
+
+    <!-- 案例 1 -->
+    <div class="card panel is-on" id="case-1" role="tabpanel" aria-labelledby="tab-1">
+      <div class="case-top">
+        <div>
+          <h3>SKILL 平台：从“一键启动器”到内部工具门户</h3>
+          <p>一个清单驱动的入口层，让 7 个异构系统共享同一套身份、统计与故障表达。</p>
+        </div>
+        <div style="text-align:right">
+          <span class="tag">主线项目</span>
+          <div class="ver">B/S 门户<br>桌面端并行</div>
+        </div>
+      </div>
+            <div class="case-impact"><b>结果</b><span>7 个系统同一天在线，累计 2,409 次会话、1,460 个登记账号；同一套登录与版本治理被后 5 个系统直接复用。</span></div>
+<div class="case-body">
+        <div class="cellfield">
+          <div class="ftitle"><i></i>业务目标</div>
+          <p>把部门内零散的工具收敛成一个入口：员工一处登录即可使用全部系统；管理者能看到“谁用了哪个系统、用了多久”；有新工具时不必改动平台代码即可上架。</p>
+        </div>
+        <div class="cellfield">
+          <div class="ftitle"><i></i>起点问题</div>
+          <p>早期每个工具都是独立 exe，靠群聊发文件、手动更新；转成在线后各系统各自域名与端口，同一个人要反复登录；出错时只看到英文异常；早期版本曾短暂公网可达但未做访问控制，而工具里存的是名单、成绩这类数据。</p>
+        </div>
+        <div class="cellfield">
+          <div class="ftitle"><i></i>我的角色</div>
+          <p>需求澄清者、产品设计者、唯一开发者、部署与运维执行者。需求来自业务同事的日常抱怨与企业 IT 的合规要求，我负责把它们转成可交付的功能与可回退的版本。</p>
+        </div>
+        <div class="cellfield">
+          <div class="ftitle"><i></i>解决思路</div>
+          <ul>
+            <li><b>清单即配置</b>：清单里一项对应一张卡片，新增系统只改配置不改代码；显示名与内部标识解耦，改名不影响下载与路由。</li>
+            <li><b>分层收口</b>：平台管入口、身份、统计、探活；工具只处理自己的业务，不重复实现登录。</li>
+            <li><b>故障可解释</b>：端口探活前置提示，错误页按“发生了什么 / 你可以怎么做 / 给管理员看的技术信息”三层呈现，超时与连不上分开表述。</li>
+            <li><b>安全默认值</b>：工具只绑本机回环，对外统一经平台反代；机审拿不准一律转人工。</li>
+          </ul>
+        </div>
+        <div class="cellfield wide">
+          <div class="ftitle"><i></i>关键成果</div>
+          <div class="resultbox">
+            <div class="rl"><b>已上线</b><span><b>7 个</b>系统统一入口；B/S 与桌面端并行维护；已上架企业微信工作台，同事从企微直接进入。</span></div>
+            <div class="rl"><b>使用量</b><span>近 30 天 <b>2,027 次</b>使用、<b>28 小时 6 分</b>总时长、<b>935 个</b>独立使用者（其中实名 <b>575</b>），累计登记账号 <b>1,460 个</b>。</span></div>
+            <div class="rl"><b>质量</b><span>某一时点全量 <b>428 项</b> + <b>107 项</b>子测试通过；上线后端口体检发现并修复 1 处可绕过登录的监听配置。</span></div>
+            <div class="rl"><b>效率</b><span>跨系统访问<span class="hl">免二次登录</span>：一次身份校验后，可在工作台内直接切换全部应用，不必逐个输入密码或记不同地址。</span></div>
+          </div>
+          <span class="src">来源：平台数据管理页（2026-12-01 读取）、VERSION.md 版本记录与测试汇总</span>
+        </div>
+        <div class="cellfield wide">
+          <div class="ftitle"><i></i>能力沉淀</div>
+          <div class="capability"><b>可复用的接入协议：</b>“平台管入口与身份、工具只管业务”的分层，使后续 5 个系统能在同一套登录、统计、反代规则下接入，而不必各自重写；<b>可复用的故障设计：</b>把人看不懂的报错翻译成“下一步做什么”，成为后续所有系统的默认交付标准。</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 案例 2 -->
+    <div class="card panel" id="case-2" role="tabpanel" aria-labelledby="tab-2">
+      <div class="case-top">
+        <div>
+          <h3>床位预约系统：把“口头占位”变成有约束的在线预约</h3>
+          <p>两个楼层、四种使用习惯、一条不能被绕过的清洁间隔规则。</p>
+        </div>
+        <div style="text-align:right">
+          <span class="tag">高频场景</span>
+          <div class="ver">Flask + SQLite</div>
+        </div>
+      </div>
+            <div class="case-impact"><b>结果</b><span>上线后累计 1,437 次会话、548 个使用者，是全平台使用频次最高的系统；撞号问题由系统硬约束兜住。</span></div>
+<div class="case-body">
+        <div class="cellfield">
+          <div class="ftitle"><i></i>业务目标</div>
+          <p>1 楼与 19 楼的床位由人工登记改为在线预约，减少撞号、空跑和反复确认；同事在手机上也能完成预约，不用回到工位。</p>
+        </div>
+        <div class="cellfield">
+          <div class="ftitle"><i></i>起点问题</div>
+          <p>登记靠口头与表格，信息不同步；床位使用后需要清洁间隔，靠人记容易冲突；上线初期手机打开整页被缩放成“蚂蚁字”，且在平台已登录、点过去仍要再登一次。</p>
+        </div>
+        <div class="cellfield">
+          <div class="ftitle"><i></i>我的角色</div>
+          <p>需求澄清、交互与数据结构设计、后端实现、内网部署与证书交付。与业务方确认“哪些规则是硬约束”，与企业 IT 确认内网访问与证书信任方式。</p>
+        </div>
+        <div class="cellfield">
+          <div class="ftitle"><i></i>解决思路</div>
+          <ul>
+            <li><b>硬约束进代码</b>：30 分钟清洁间隔在服务端校验，不依赖使用者记忆；冲突在选择阶段就提示。</li>
+            <li><b>四种视图</b>覆盖不同使用习惯（按床位、按时间等），同一份数据不同看法。</li>
+            <li><b>跨主机登录用票据</b>：两个系统主机名不同、Cookie 不共享，改为平台签发短期票据、下游校验，票据放在地址片段不进日志。</li>
+            <li><b>内网交付按 Windows 规矩验收</b>：自建内部 CA 签发证书，配一键信任脚本，纯 ASCII 批处理 + 带 BOM 的 PowerShell，双击即可。</li>
+          </ul>
+        </div>
+        <div class="cellfield wide">
+          <div class="ftitle"><i></i>关键成果</div>
+          <div class="resultbox">
+            <div class="rl"><b>已上线</b><span>在线运行，平台内免二次登录；手机端自适应。</span></div>
+            <div class="rl"><b>使用量</b><span>2026-10-15 起累计 <b>1,437 次</b>使用会话、<b>548 个</b>独立使用者，是平台上使用量最高的系统。</span></div>
+            <div class="rl"><b>质量</b><span>全量 <b>144 项</b>测试通过（2026-10-16 记录），含 UI 冒烟与部署资产校验。</span></div>
+            <div class="rl"><b>可交付</b><span>证书交付包（根证书 + 安装脚本 + 使用说明）打包发给同事，无需手工导入。</span></div>
+            <div class="rl"><b>效率</b><span>在 603 次有时长记录的预约会话中，中位 <span class="hl">20 秒</span>、四分之三在 106 秒内完成；同床同时段冲突在提交时由规则校验拦截，不再依赖事后发现。</span></div>
+          </div>
+          <span class="src">来源：平台使用记录（按 skill 统计）、床位预约系统测试与部署记录</span>
+        </div>
+        <div class="cellfield wide">
+          <div class="ftitle"><i></i>能力沉淀</div>
+          <div class="capability"><b>“业务硬约束要由系统兜住，而不是靠人记住”</b>——这条判断后来被复用到成绩核查（规则校验）与工时填报（占比校验）。<b>跨域登录的票据方案</b>成为平台单点登录的标准做法；<b>交付物也要验收</b>（编码、换行、文件名一致性）成为后续所有对同事分发文件的前置检查。</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 案例 3 -->
+    <div class="card panel" id="case-3" role="tabpanel" aria-labelledby="tab-3">
+      <div class="case-top">
+        <div>
+          <h3>文献辅助助手：把“找—筛—读”接进一个界面</h3>
+          <p>先结构化，再谈 AI：检索、题录、开放获取全文、中文翻译、去重统计。</p>
+        </div>
+        <div style="text-align:right">
+          <span class="tag">AI 落地</span>
+          <div class="ver">本地桌面工具</div>
+        </div>
+      </div>
+            <div class="case-impact"><b>结果</b><span>累计 66 次检索会话、36 个使用者；单次检索可拿到去重后上百条题录与开放获取全文。</span></div>
+<div class="case-body">
+        <div class="cellfield">
+          <div class="ftitle"><i></i>业务目标</div>
+          <p>让医学部同事在一个界面里完成文献检索、初筛与快速理解，减少在多个站点之间复制粘贴的时间，并把结果沉淀成可统计的记录。</p>
+        </div>
+        <div class="cellfield">
+          <div class="ftitle"><i></i>起点问题</div>
+          <p>检索、下载、翻译分散在不同站点；同一篇文献多次出现，人工去重靠标题字面容易漏；英文摘要阅读慢，直接丢给模型又难以核对原文。</p>
+        </div>
+        <div class="cellfield">
+          <div class="ftitle"><i></i>我的角色</div>
+          <p>产品定义（哪些环节值得自动化、哪些必须保留人工）、抓取与解析实现、大模型能力接入、前端界面与结果呈现。</p>
+        </div>
+        <div class="cellfield">
+          <div class="ftitle"><i></i>解决思路</div>
+          <ul>
+            <li><b>先结构化后 AI</b>：先把题录、摘要、开放获取链接落成统一结构，翻译只是其中的一步，不是起点。</li>
+            <li><b>去重按标识符</b>而非标题字面，避免同一文献因标点差异重复入库。</li>
+            <li><b>AI 输出可核对</b>：翻译结果与原文并列展示、可一键复制，属于“辅助理解”，不作为引用依据。</li>
+            <li><b>把失败态设计进流程</b>：限流、超时、无开放获取全文都是常态，界面要说清是“没有”还是“取不到”。</li>
+          </ul>
+        </div>
+        <div class="cellfield wide">
+          <div class="ftitle"><i></i>关键成果</div>
+          <div class="resultbox">
+            <div class="rl"><b>已上线</b><span>运行于平台，单界面完成检索→题录/摘要→开放获取 PDF→中文翻译→去重统计。</span></div>
+            <div class="rl"><b>使用量</b><span>2026-10-15 起累计 <b>66 次</b>检索会话、<b>36 个</b>独立使用者。</span></div>
+            <div class="rl"><b>可用性</b><span>抓取与翻译均支持批量；结果可复制、可导出，便于写综述时二次整理。</span></div>
+            <div class="rl"><b>效率</b><span>累计执行 <span class="hl">174 轮</span>检索；单轮会话中位约 3 分钟，覆盖题录抓取、全文下载与中文翻译。</span></div>
+          </div>
+          <span class="src">来源：平台使用记录（按 skill 统计）、文献爬虫 CHANGELOG</span>
+        </div>
+        <div class="cellfield wide">
+          <div class="ftitle"><i></i>能力沉淀</div>
+          <div class="capability"><b>“AI 只做它擅长的那一段”</b>：模型负责翻译与初步摘要，检索准确性、去重逻辑、引用判断仍由确定性代码与人工把关。<b>“先结构化、再智能化”</b>成为后续语音问卷与内容机审的共同前提——没有干净的结构，AI 只会放大混乱。</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 案例 4 -->
+    <div class="card panel" id="case-4" role="tabpanel" aria-labelledby="tab-4">
+      <div class="case-top">
+        <div>
+          <h3>在线问卷：一次录音说完整份，题目后台随时改</h3>
+          <p>把语音识别放在“速记员”的位置，而不是“最终裁决者”。</p>
+        </div>
+        <div style="text-align:right">
+          <span class="tag">AI 落地</span>
+          <div class="ver">挂在平台 /tools 下</div>
+        </div>
+      </div>
+            <div class="case-impact"><b>结果</b><span>累计 68 次填写会话、16 个使用者；题目改动不再需要重发链接，反馈从“打字”变成“说一遍”。</span></div>
+<div class="case-body">
+        <div class="cellfield">
+          <div class="ftitle"><i></i>业务目标</div>
+          <p>降低填写成本：让填写人（临床、销售等移动场景多）少打字；让管理员改题目时不必等开发重新发版。</p>
+        </div>
+        <div class="cellfield">
+          <div class="ftitle"><i></i>起点问题</div>
+          <p>问卷题目经常微调，每次改动都要改代码；手机上逐题打字慢、易放弃，回收质量参差。</p>
+        </div>
+        <div class="cellfield">
+          <div class="ftitle"><i></i>我的角色</div>
+          <p>交互设计、语音识别接入、结构化表单与后台配置设计，以及上线后的填写体验调优。</p>
+        </div>
+        <div class="cellfield">
+          <div class="ftitle"><i></i>解决思路</div>
+          <ul>
+            <li><b>一次录音、整份识别</b>：识别结果直接落到对应题目，填写人可当场逐项修改。</li>
+            <li><b>人机分工明确</b>：机器给初稿，人做确认；不做“识别即提交”。</li>
+            <li><b>题目配置化</b>：题目结构与选项放后台，改题不发版。</li>
+            <li><b>降级可用</b>：语音不可用时保留手填路径，不把单一能力做成硬依赖。</li>
+          </ul>
+        </div>
+        <div class="cellfield wide">
+          <div class="ftitle"><i></i>关键成果</div>
+          <div class="resultbox">
+            <div class="rl"><b>已上线</b><span>运行于平台，形成“录音 → 结构化表单 → 人工确认”的闭环。</span></div>
+            <div class="rl"><b>使用量</b><span>2026-10-15 起累计 <b>68 次</b>填写会话、<b>16 个</b>独立使用者；平台每个系统都挂了一份使用反馈问卷。</span></div>
+            <div class="rl"><b>可维护</b><span>题目调整在后台完成，不依赖重新打包与发版。</span></div>
+            <div class="rl"><b>效率</b><span>在 37 次有时长记录的填写会话中，中位 <span class="hl">42 秒</span>；识别结果在提交前可逐项修改，填错不必重录整份。</span></div>
+          </div>
+          <span class="src">来源：平台使用记录（按 skill 统计）、问卷设计记录</span>
+        </div>
+        <div class="cellfield wide">
+          <div class="ftitle"><i></i>能力沉淀</div>
+          <div class="capability"><b>人机协同的默认姿态</b>：凡是模型输出可能出错的地方，都留一个“人可修正”的入口，并且默认不自动提交。这一条同时约束了文献翻译与内容机审的设计——机审拿不准就转人工，而不是猜。</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 3. 系统实录 ============ -->
+<section id="live">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker"><span class="idx">02</span></div>
+      <h2>一个入口加七个系统，点一个看一个</h2>
+      <p>以下截图与录屏全部取自 2026-12-01 生产环境的真实页面，未做界面美化；已隐去他人姓名与工号。左侧列出八个系统，点一个就换成它自己的录屏与说明：<b>它解决了什么问题、我和需求方沟通了什么、需要企业 IT 支持什么</b>。平台那一段包含<b>权限设置</b>与<b>故障告警</b>。使用数据来自平台的按账号使用记录，口径为「每条记录归属于它发生当时登录的账号」。</p>
+    </div>
+
+    <div class="kpi">
+      <div><b>2,027</b><span>近 30 天使用次数</span></div>
+      <div><b>28 时 6 分</b><span>近 30 天累计使用时长</span></div>
+      <div><b>935</b><span>近 30 天独立使用者<br>（其中实名 575）</span></div>
+      <div><b>1,460</b><span>已登记账号总数<br>（15 个系统被用过）</span></div>
+    </div>
+
+    <figure class="shot shot-strip" style="margin:0 0 6px">
+      <div class="frame" style="aspect-ratio:1800/387"><img src="assets/usage-metrics.jpg" alt="平台数据管理页：使用次数、时长、独立使用者、账号数等指标" loading="lazy"></div>
+      <figcaption class="cap">
+        <b>平台 · 数据管理（使用统计）</b>
+        <small>近 30 天：2,027 次使用、28 时 6 分、935 个独立使用者、575 个实名、1,017 次登录、137 次失败；可按账号导出 CSV 复核。</small>
+        <span class="tag">真实截图</span>
+      </figcaption>
+    </figure>
+
+    <div class="sys-switch">
+      <div class="sys-list" role="tablist" aria-label="系统列表">
+        <button class="sys-item is-on" type="button" role="tab" data-sys="platform"
+                aria-selected="true" aria-controls="sys-platform">
+          <span class="sys-no">01</span>
+          <span class="sys-txt"><b>SKILL 平台</b></span>
+        </button>
+        <button class="sys-item" type="button" role="tab" data-sys="bed"
+                aria-selected="false" aria-controls="sys-bed">
+          <span class="sys-no">02</span>
+          <span class="sys-txt"><b>床位预约系统</b></span>
+        </button>
+        <button class="sys-item" type="button" role="tab" data-sys="recruit"
+                aria-selected="false" aria-controls="sys-recruit">
+          <span class="sys-no">03</span>
+          <span class="sys-txt"><b>模特招募</b></span>
+        </button>
+        <button class="sys-item" type="button" role="tab" data-sys="devfill"
+                aria-selected="false" aria-controls="sys-devfill">
+          <span class="sys-no">04</span>
+          <span class="sys-txt"><b>研发系统快速填报</b></span>
+        </button>
+        <button class="sys-item" type="button" role="tab" data-sys="lit"
+                aria-selected="false" aria-controls="sys-lit">
+          <span class="sys-no">05</span>
+          <span class="sys-txt"><b>文献辅助助手</b></span>
+        </button>
+        <button class="sys-item" type="button" role="tab" data-sys="crypto"
+                aria-selected="false" aria-controls="sys-crypto">
+          <span class="sys-no">06</span>
+          <span class="sys-txt"><b>加密系统</b></span>
+        </button>
+        <button class="sys-item" type="button" role="tab" data-sys="examcheck"
+                aria-selected="false" aria-controls="sys-examcheck">
+          <span class="sys-no">07</span>
+          <span class="sys-txt"><b>表格核查助手</b></span>
+        </button>
+        <button class="sys-item" type="button" role="tab" data-sys="qform"
+                aria-selected="false" aria-controls="sys-qform">
+          <span class="sys-no">08</span>
+          <span class="sys-txt"><b>在线问卷（语音填写）</b></span>
+        </button>
+      </div>
+      <div class="sys-panels">
+      <article class="sys-panel is-on" id="sys-platform" role="tabpanel" aria-labelledby="tab-platform">
+        <div class="sys-media">
+          <video poster="assets/demo-platform.jpg?v=1201" preload="none" playsinline muted>
+            <source src="assets/demo-platform.mp4?v=1201" type="video/mp4">
+          </video>
+          <button class="sys-play" type="button">
+            <span class="pill"><i>▶</i>播放演示</span>
+          </button>
+        </div>
+        <div class="sys-head">
+          <div class="sys-title">
+            <h3>SKILL 平台</h3>
+            <span class="sys-tag">主线项目</span>
+          </div>
+          <div class="sys-meta">真实操作录屏 · 已脱敏</div>
+          <p class="sys-intro">清单驱动的内部工具门户：七个系统共用一套登录、一套使用统计、一套错误表达与版本治理。</p>
+        </div>
+        <div class="sys-cols">
+          <div class="sys-col prob">
+            <h4>它解决的问题</h4>
+            <ul>
+            <li>工具装在各人电脑里，换台机器就找不到，版本也对不上。</li>
+            <li>谁在用、用了多久没有记录，做取舍只能凭印象。</li>
+            <li>每个工具一套账号体系，密码散落在聊天记录里。</li>
+            </ul>
+          </div>
+          <div class="sys-col talk">
+            <h4>我和需求方沟通的</h4>
+            <ul>
+            <li>与各业务负责人确认「谁能用哪个系统」——按「部门 × 技能」两维划权限，谁能用哪个系统有明确清单。</li>
+            <li>与使用最多的几个同事定卡片顺序和叫法：名字要按业务里的说法，不按代码里的名字。</li>
+            <li>把零散诉求收成一份清单统一排优先级，先判断「该不该做」，再决定「先做哪个」。</li>
+            </ul>
+          </div>
+          <div class="sys-col it">
+            <h4>需要企业 IT 支持的</h4>
+            <ul>
+            <li>一台内网服务器与域名解析，网关侧终止 TLS。</li>
+            <li>企业微信自建应用：通讯录拉取、身份与免登录、应用消息推送。</li>
+            <li>端口与防火墙策略——工具只监听回环，统一经平台反代。</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="sys-panel" id="sys-bed" role="tabpanel" aria-labelledby="tab-bed">
+        <div class="sys-media">
+          <video poster="assets/demo-bed.jpg?v=1201" preload="none" playsinline muted>
+            <source src="assets/demo-bed.mp4?v=1201" type="video/mp4">
+          </video>
+          <button class="sys-play" type="button">
+            <span class="pill"><i>▶</i>播放演示</span>
+          </button>
+        </div>
+        <div class="sys-head">
+          <div class="sys-title">
+            <h3>床位预约系统</h3>
+            <span class="sys-tag">使用量最高</span>
+          </div>
+          <div class="sys-meta">真实操作录屏 · 已脱敏</div>
+          <p class="sys-intro">1 楼诊所与 19 楼医学部／客户成功部的床位在线上统一看板与平面图，预约、排床、临时补录一体。</p>
+        </div>
+        <div class="sys-cols">
+          <div class="sys-col prob">
+            <h4>它解决的问题</h4>
+            <ul>
+            <li>床位靠群里喊，撞号了才发现；清洁间隔没人卡。</li>
+            <li>手机上看不清——表格要左右拖，字只有指甲盖大。</li>
+            <li>现场临时补的床位没记下来，事后无从追溯。</li>
+            </ul>
+          </div>
+          <div class="sys-col talk">
+            <h4>我和需求方沟通的</h4>
+            <ul>
+            <li>与排床负责人过房间清单与楼层归属：哪些房间归 19 楼、哪些归 1 楼诊所。</li>
+            <li>确认 30 分钟清洁间隔卡在哪些房间，以及清洁中的床位能不能被抢。</li>
+            <li>反复对齐的一条：宁可多一次确认，也不让两个人约到同一张床。</li>
+            </ul>
+          </div>
+          <div class="sys-col it">
+            <h4>需要企业 IT 支持的</h4>
+            <ul>
+            <li>内网私有 IP 拿不到公网证书 → 与 IT 确认走自建内部 CA，客户端装一次根证书。</li>
+            <li>8443 端口放行、内网域名解析、出入网策略。</li>
+            <li>平台账号只读同步，保证「点卡片直接进」的免登录可用。</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="sys-panel" id="sys-recruit" role="tabpanel" aria-labelledby="tab-recruit">
+        <div class="sys-media">
+          <video poster="assets/demo-recruit.jpg?v=1201" preload="none" playsinline muted>
+            <source src="assets/demo-recruit.mp4?v=1201" type="video/mp4">
+          </video>
+          <button class="sys-play" type="button">
+            <span class="pill"><i>▶</i>播放演示</span>
+          </button>
+        </div>
+        <div class="sys-head">
+          <div class="sys-title">
+            <h3>模特招募</h3>
+            <span class="sys-tag">与床位协同</span>
+          </div>
+          <div class="sys-meta">真实操作录屏 · 已脱敏</div>
+          <p class="sys-intro">招募需求发布、员工代报名与实名、审批与排床；与床位预约打通，排床时直接跳转并预填房间与日期。</p>
+        </div>
+        <div class="sys-cols">
+          <div class="sys-col prob">
+            <h4>它解决的问题</h4>
+            <ul>
+            <li>招募靠群里接龙，代报名信息不全、来源说不清。</li>
+            <li>报名和排床是两张表，审批完还要手工再录一遍。</li>
+            <li>公开报名链接既要发给外部，又不能把内部系统暴露出去。</li>
+            </ul>
+          </div>
+          <div class="sys-col talk">
+            <h4>我和需求方沟通的</h4>
+            <ul>
+            <li>与招募负责人定招募标准（皮肤问题类型、疤痕、纹身）、名额与操作房间。</li>
+            <li>与审批人确认谁能代报名、被否的原因怎么回给报名人。</li>
+            <li>与执行同事确认「报名实名」到什么程度——只核内部员工，还是外部也要留联系方式。</li>
+            </ul>
+          </div>
+          <div class="sys-col it">
+            <h4>需要企业 IT 支持的</h4>
+            <ul>
+            <li>企业微信 JS-SDK（分享卡片、取身份），需 IT 配可信域名。</li>
+            <li>与床位系统共用平台账号，跨系统免登录票据的密钥分发。</li>
+            <li>独立端口与反代路径，外网只放公开报名入口。</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="sys-panel" id="sys-devfill" role="tabpanel" aria-labelledby="tab-devfill">
+        <div class="sys-media">
+          <video poster="assets/demo-devfill.jpg?v=1201" preload="none" playsinline muted>
+            <source src="assets/demo-devfill.mp4?v=1201" type="video/mp4">
+          </video>
+          <button class="sys-play" type="button">
+            <span class="pill"><i>▶</i>播放演示</span>
+          </button>
+        </div>
+        <div class="sys-head">
+          <div class="sys-title">
+            <h3>研发系统快速填报</h3>
+            <span class="sys-tag">自动化填报</span>
+          </div>
+          <div class="sys-meta">真实操作录屏 · 已脱敏</div>
+          <p class="sys-intro">按组别配置研发占比与每日工时，自动识别节假日与调休，后台登录 EHR 代填并回读核对，最后交人工确认提交。</p>
+        </div>
+        <div class="sys-cols">
+          <div class="sys-col prob">
+            <h4>它解决的问题</h4>
+            <ul>
+            <li>每月在 EHR 里手工点几十行，漏一行就重来。</li>
+            <li>组别不同、研发占比不同，规则全靠人记。</li>
+            <li>节假日调休一多，应出勤天数就算错。</li>
+            </ul>
+          </div>
+          <div class="sys-col talk">
+            <h4>我和需求方沟通的</h4>
+            <ul>
+            <li>与组长／PMO 定组别划分、研发占比、模板里的项目编码与任务名。</li>
+            <li>与 HR 侧确认调休补班的口径，以及节假日文字怎么写才解析得准。</li>
+            <li>坚持留一道人工确认：机器只填不提交，按不按提交键由本人决定。</li>
+            </ul>
+          </div>
+          <div class="sys-col it">
+            <h4>需要企业 IT 支持的</h4>
+            <ul>
+            <li>EHR 测试账号与页面结构——自动化跟着页面走，页面改版就会断。</li>
+            <li>内网访问与登录白名单；企业微信提醒的发送通道。</li>
+            <li>明确一条边界：不代存员工密码，只用本机记住的凭据。</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="sys-panel" id="sys-lit" role="tabpanel" aria-labelledby="tab-lit">
+        <div class="sys-media">
+          <video poster="assets/demo-lit.jpg?v=1201" preload="none" playsinline muted>
+            <source src="assets/demo-lit.mp4?v=1201" type="video/mp4">
+          </video>
+          <button class="sys-play" type="button">
+            <span class="pill"><i>▶</i>播放演示</span>
+          </button>
+        </div>
+        <div class="sys-head">
+          <div class="sys-title">
+            <h3>文献辅助助手</h3>
+            <span class="sys-tag">AI 提效</span>
+          </div>
+          <div class="sys-meta">真实操作录屏 · 已脱敏</div>
+          <p class="sys-intro">一个界面完成检索 → 题录／摘要 → 开放获取全文 → 中文翻译 → 去重统计与打包下载。</p>
+        </div>
+        <div class="sys-cols">
+          <div class="sys-col prob">
+            <h4>它解决的问题</h4>
+            <ul>
+            <li>检索、下载、翻译、去重要在四五个网站之间来回搬。</li>
+            <li>拿到的 PDF 一堆，哪篇读过、哪篇重复说不清。</li>
+            <li>想先中文速览，只能一篇篇贴进翻译工具。</li>
+            </ul>
+          </div>
+          <div class="sys-col talk">
+            <h4>我和需求方沟通的</h4>
+            <ul>
+            <li>与医学部同事确认检索主题怎么描述：什么人群、看什么指标、要解决什么问题。</li>
+            <li>确认交付物是题录、摘要还是全文 PDF，中文要整篇还是分节。</li>
+            <li>说清定位：它输出的是候选集，筛选与结论仍由人来定——工具负责把范围收窄，专业判断留在人这一侧。</li>
+            </ul>
+          </div>
+          <div class="sys-col it">
+            <h4>需要企业 IT 支持的</h4>
+            <ul>
+            <li>服务器出网策略（公开文献库与开放获取全文）、限速与代理。</li>
+            <li>结果保存的磁盘配额与目录权限。</li>
+            <li>一起确认红线：只碰公开文献，患者数据与内部资料不出内网。</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="sys-panel" id="sys-crypto" role="tabpanel" aria-labelledby="tab-crypto">
+        <div class="sys-media">
+          <video poster="assets/demo-crypto.jpg?v=1201" preload="none" playsinline muted>
+            <source src="assets/demo-crypto.mp4?v=1201" type="video/mp4">
+          </video>
+          <button class="sys-play" type="button">
+            <span class="pill"><i>▶</i>播放演示</span>
+          </button>
+        </div>
+        <div class="sys-head">
+          <div class="sys-title">
+            <h3>加密系统</h3>
+            <span class="sys-tag">安全外发</span>
+          </div>
+          <div class="sys-meta">真实操作录屏 · 已脱敏</div>
+          <p class="sys-intro">本地把文件封装成加密容器，可生成能在手机上直接打开的加密网页；解密按容器元数据还原原文件名。</p>
+        </div>
+        <div class="sys-cols">
+          <div class="sys-col prob">
+            <h4>它解决的问题</h4>
+            <ul>
+            <li>对外发文件通常只有「别转发」这类口头约定，缺少可执行的技术手段。</li>
+            <li>装加密软件要审批，收件人还得装同一个软件。</li>
+            <li>加密后文件名丢了，收件人不知道该解哪一个。</li>
+            </ul>
+          </div>
+          <div class="sys-col talk">
+            <h4>我和需求方沟通的</h4>
+            <ul>
+            <li>与需要外发文件的同事确认哪些场景必须加密、口令怎么单独传。</li>
+            <li>收到最多的一条反馈是「手机上要能直接看」，所以补了加密网页形态。</li>
+            <li>跟需求方确认收件人那一端不能装任何软件——这决定了技术方案。</li>
+            </ul>
+          </div>
+          <div class="sys-col it">
+            <h4>需要企业 IT 支持的</h4>
+            <ul>
+            <li>端口与上传大小限制，大文件走分片。</li>
+            <li>与 IT 对齐「文件不上传、只在本地处理」这条边界能不能对外讲。</li>
+            <li>分发渠道（企业微信、邮件网关）对 .enc 与 .html 附件的拦截策略。</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="sys-panel" id="sys-examcheck" role="tabpanel" aria-labelledby="tab-examcheck">
+        <div class="sys-media">
+          <video poster="assets/demo-examcheck.jpg?v=1201" preload="none" playsinline muted>
+            <source src="assets/demo-examcheck.mp4?v=1201" type="video/mp4">
+          </video>
+          <button class="sys-play" type="button">
+            <span class="pill"><i>▶</i>播放演示</span>
+          </button>
+        </div>
+        <div class="sys-head">
+          <div class="sys-title">
+            <h3>表格核查助手</h3>
+            <span class="sys-tag">数据核对</span>
+          </div>
+          <div class="sys-meta">真实操作录屏 · 已脱敏</div>
+          <p class="sys-intro">名单与成绩批量交叉核查：四色标记、保持原始顺序、四页签导出；另有「多表合并补全」按指定列对齐。</p>
+        </div>
+        <div class="sys-cols">
+          <div class="sys-col prob">
+            <h4>它解决的问题</h4>
+            <ul>
+            <li>报名表和成绩表两张，肉眼比对几百行。</li>
+            <li>同名同姓、手机号少一位、场次写错，人眼很难发现。</li>
+            <li>核对完还要按原始顺序排回去，一排序就乱。</li>
+            </ul>
+          </div>
+          <div class="sys-col talk">
+            <h4>我和需求方沟通的</h4>
+            <ul>
+            <li>与培训／考核负责人确认名单从哪来、合格线多少、结果怎么标色。</li>
+            <li>问清同名同姓怎么处理——最终做成「姓名＋手机号」双匹配的严格模式。</li>
+            <li>反复确认的一条：宁可标出来让人判断，也不自动替人下结论。</li>
+            </ul>
+          </div>
+          <div class="sys-col it">
+            <h4>需要企业 IT 支持的</h4>
+            <ul>
+            <li>基本不需要 IT 介入（纯本地处理），但要一起确认考核数据不出内网。</li>
+            <li>Excel / WPS 版本兼容（.xls / .xlsx / .csv）。</li>
+            <li>打印与 PDF 导出的纸张开数与页边距，按实际打印场景确认。</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="sys-panel" id="sys-qform" role="tabpanel" aria-labelledby="tab-qform">
+        <div class="sys-media">
+          <video poster="assets/demo-qform.jpg?v=1201" preload="none" playsinline muted>
+            <source src="assets/demo-qform.mp4?v=1201" type="video/mp4">
+          </video>
+          <button class="sys-play" type="button">
+            <span class="pill"><i>▶</i>播放演示</span>
+          </button>
+        </div>
+        <div class="sys-head">
+          <div class="sys-title">
+            <h3>在线问卷（语音填写）</h3>
+            <span class="sys-tag">反馈闭环</span>
+          </div>
+          <div class="sys-meta">真实操作录屏 · 已脱敏</div>
+          <p class="sys-intro">录音一次说完整份问卷，识别结果落到结构化表单并可逐项修改；题目在后台随时改，不用重新发版。</p>
+        </div>
+        <div class="sys-cols">
+          <div class="sys-col prob">
+            <h4>它解决的问题</h4>
+            <ul>
+            <li>问卷一条条打字，手机上一个字一个字敲。</li>
+            <li>题目一改就要重新发链接，已发出去的链接全废。</li>
+            <li>回收后还要人工整理成表，反馈往往石沉大海。</li>
+            </ul>
+          </div>
+          <div class="sys-col talk">
+            <h4>我和需求方沟通的</h4>
+            <ul>
+            <li>与各系统负责人定题目与必填项、要不要语音、填完给谁看。</li>
+            <li>在每个系统卡片上挂一份使用反馈问卷，把「用得顺不顺」变成可回收的输入。</li>
+            <li>与填写人确认：语音识别错了要能当场改，而不是让人重录。</li>
+            </ul>
+          </div>
+          <div class="sys-col it">
+            <h4>需要企业 IT 支持的</h4>
+            <ul>
+            <li>语音识别服务需要出网（大模型接口），一起确认数据合规边界。</li>
+            <li>企业微信内打开的域名与分享策略、后台账号与平台账号的关系。</li>
+            <li>是否需要绑定企业微信身份，防止同一人重复填写。</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+      </div>
+    </div>
+
+    <div class="collab card">
+      <div class="collab-col">
+        <h3><span class="dot"></span>和需求方，我固定问三件事</h3>
+        <ul>
+          <li><b>规则从哪来</b>　谁能用、什么条件下能用，权限与流程一律由业务定义，我只负责把它变成系统里可执行的判断。</li>
+          <li><b>现在怎么凑合</b>　群接龙、Excel、口头约定——先看清临时方案卡在哪一步，才知道哪一步最该被替代。</li>
+          <li><b>什么不能动</b>　哪些环节必须留给人确认（提交、审批、下结论）。自动化只做到「填好等你按」，不替人拍板。</li>
+        </ul>
+      </div>
+      <div class="collab-col it">
+        <h3><span class="dot"></span>找 IT，我固定要四样</h3>
+        <ul>
+          <li><b>一台机器与一个域名</b>　内网服务器、域名解析、反向代理，TLS 在网关侧终止。</li>
+          <li><b>一套身份</b>　企业微信自建应用：通讯录拉取、身份与免登录、应用消息；平台签票、下游各自校验。</li>
+          <li><b>一组端口与证书</b>　工具只监听回环、统一走平台反代；内网 IP 拿不到公网证书，改走自建内部 CA。</li>
+          <li><b>一条出网红线</b>　哪些接口可以出网（公开文献库、语音识别），哪些数据一步都不能出去。</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="card dist">
+      <h3>各系统使用分布（2026-10-15 起累计 42 天）</h3>
+      <p class="sub">会话数 = 同一账号对同一系统的一次连续使用；括号内为独立使用者数。</p>
+      <div class="dist-row"><b>床位预约系统</b><span class="bar"><i style="width:100%"></i></span><span class="v">1,437 次（548 人）</span></div>
+      <div class="dist-row"><b>模特招募</b><span class="bar"><i style="width:31%"></i></span><span class="v">451 次（11 人）</span></div>
+      <div class="dist-row"><b>研发系统快速填报</b><span class="bar"><i style="width:11.5%"></i></span><span class="v">165 次（59 人）</span></div>
+      <div class="dist-row"><b>表格核查助手</b><span class="bar"><i style="width:5%"></i></span><span class="v">71 次（17 人）</span></div>
+      <div class="dist-row"><b>在线问卷</b><span class="bar"><i style="width:4.8%"></i></span><span class="v">68 次（16 人）</span></div>
+      <div class="dist-row"><b>文献辅助助手</b><span class="bar"><i style="width:4.6%"></i></span><span class="v">66 次（36 人）</span></div>
+      <div class="dist-row"><b>加密系统</b><span class="bar"><i style="width:3%"></i></span><span class="v">43 次（30 人）</span></div>
+      <p class="note">模特招募会话数偏高、人数偏少，是因为它同时承载「公开报名链接」——报名者不登录平台也会被计为一次会话。这条数据反过来解释了为什么该系统的报名链路必须单独设计免登录入口。</p>
+    </div>
+
+    <p class="note">脱敏说明：截图与录屏中他人的姓名统一显示为「姓 + ＊＊」或整列模糊，工号显示为「BD0＊＊＊＊」，账号显示为前三位 + ＊＊＊；数据管理页只呈现聚合指标，未展示按账号明细。品牌与系统名称保持原样，用于说明工作背景。</p>
+  </div>
+</section>
+
+<!-- ============ 4. 系统能力 ============ -->
+<section id="systems">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker"><span class="idx">03</span></div>
+      <h2>平台加 7 个系统，一套分工：我做什么，明确不做什么</h2>
+      <p>“能力边界”是这一节的重点。内部系统最容易被误解的地方，是让人以为它能替代人事规则、审批流程或院内系统；把边界写清楚，协作成本才会下降。</p>
+    </div>
+
+    <table class="sys-table">
+      <thead>
+        <tr>
+          <th style="width:22%">系统 / 版本</th>
+          <th style="width:36%">我承担的能力</th>
+          <th style="width:42%">能力边界（不在范围内）</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td data-l="系统"><span class="sys-name">SKILL 平台</span><em>B/S 门户 · 桌面端并行</em></td>
+          <td data-l="我承担" class="mine">统一入口与清单驱动、登录与会话、按账号使用统计、单点登录票据、服务探活与分级错误页、模块反代、文档中心与使用指引、技能自助提交与三层机审</td>
+          <td data-l="能力边界" class="boundary"><b>不承载业务规则</b>（规则在各工具内）；<b>不管理账号源</b>（统一身份认证由企业 IT 提供，平台只做对接）；<b>不做跨部门数据集成</b>（未接入院内业务系统的数据接口）。</td>
+        </tr>
+        <tr>
+          <td data-l="系统"><span class="sys-name">床位预约系统</span><em>Flask + SQLite</em></td>
+          <td data-l="我承担" class="mine">1 楼 / 19 楼床位预约、四种视图、30 分钟清洁间隔校验、平台单点登录、内网独立入口与内部 CA 证书交付</td>
+          <td data-l="能力边界" class="boundary"><b>不接管排班与人事规则</b>；<b>不判断床位实际物理状态</b>（以现场为准，系统只记录预约）；<b>不替代院内信息系统</b>，数据不与其互通。</td>
+        </tr>
+        <tr>
+          <td data-l="系统"><span class="sys-name">模特招募</span><em>独立系统（8098）</em></td>
+          <td data-l="我承担" class="mine">招募需求发布、员工代报名与实名、审批与排床、企业微信侧 JS-SDK 接入、与床位预约的跨系统免登录跳转</td>
+          <td data-l="能力边界" class="boundary"><b>不做医学筛选与知情同意判定</b>（由业务方与研究团队负责）；<b>不替代企业微信通讯录</b>，只读取组织与身份；<b>不承载受试者随访</b>。</td>
+        </tr>
+        <tr>
+          <td data-l="系统"><span class="sys-name">研发系统快速填报</span><em>tkinter + Playwright</em></td>
+          <td data-l="我承担" class="mine">按组别配置研发占比、节假日与农历识别、自动填报并回读核对、异常中断与重试</td>
+          <td data-l="能力边界" class="boundary"><b>不修改源系统规则</b>；<b>不代替审批</b>；填报是否成功<b>以源系统回读结果为准</b>，工具只负责执行与核对。</td>
+        </tr>
+        <tr>
+          <td data-l="系统"><span class="sys-name">文献辅助助手</span><em>本地桌面工具</em></td>
+          <td data-l="我承担" class="mine">公开文献库检索、题录与摘要抓取、开放获取 PDF 定位、大模型中文翻译、去重与统计</td>
+          <td data-l="能力边界" class="boundary"><b>不提供付费全文</b>；<b>翻译仅辅助理解</b>，不作为引用依据；<b>不代替人工筛选</b>，纳入/排除判断仍由研究者完成。</td>
+        </tr>
+        <tr>
+          <td data-l="系统"><span class="sys-name">加密系统</span><em>cryptography + pywebview</em></td>
+          <td data-l="我承担" class="mine">本地文件加解密、容器保留原文件名与类型元数据、解密后自动还原、本地 Web 解锁界面</td>
+          <td data-l="能力边界" class="boundary"><b>不做密钥托管与找回</b>（口令由使用者自持，丢失不可恢复）；<b>不替代企业级数据防泄漏</b>；<b>不上传文件</b>，全程本地处理。</td>
+        </tr>
+        <tr>
+          <td data-l="系统"><span class="sys-name">表格核查助手</span><em>openpyxl + calamine</em></td>
+          <td data-l="我承担" class="mine">名单与成绩批量交叉核查（成绩≥90 且报名本场）、四色结果标记、四页签导出、保持原始人员顺序、大表稳定处理</td>
+          <td data-l="能力边界" class="boundary"><b>不做成绩录入与判定</b>；<b>核查规则由业务方确定</b>，工具只执行；<b>不保存名单数据</b>，处理在本机完成。</td>
+        </tr>
+        <tr>
+          <td data-l="系统"><span class="sys-name">在线问卷</span><em>自建，挂在平台 /tools 下</em></td>
+          <td data-l="我承担" class="mine">语音一次录完整份问卷、识别结果结构化落表并可逐项修改、题目后台配置、手填降级路径</td>
+          <td data-l="能力边界" class="boundary"><b>识别结果需人工确认</b>，不自动提交；<b>不做统计分析平台</b>（导出后由业务方处理）；<b>不做多语言与复杂跳转逻辑</b>。</td>
+        </tr>
+      </tbody>
+    </table>
+    <div class="legend">
+      <span><i style="background:#0E7C86"></i>我承担的部分</span>
+      <span><i style="background:#C98418"></i>明确不在范围内的部分</span>
+      <span>系统清单、技术栈与使用数据取自平台配置与访问记录。</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 5. 项目价值 ============ -->
+<section id="value">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker"><span class="idx">04</span></div>
+      <h2>这套东西到底值多少：五个能说清的价值</h2>
+      <p>核心定位是「业务流程优化的轻量化业务系统集成平台」：不做大系统，而是把分散在个人电脑与群聊里的工作收进一个入口，先用最低成本跑起来，再逐步沉淀成可复用模块——这套路径对资源有限、需求零散的部门同样适用。</p>
+    </div>
+
+    <ol class="values">
+      <li>
+        <div class="v-h"><b>工作提效</b><span>减少重复劳动，释放专业人力</span></div>
+        <div class="v-b">
+          <p>研发工时填报、床位预约、资质审核这些事，原本卡在重复录入、人工核对和来回问进度上。现在把规则写进系统，人只做判断。</p>
+          <div class="v-m"><b>2 分钟</b>内完成一次月度工时填报，较手工逐条填写减少约 <b>86.67%</b></div>
+        </div>
+      </li>
+      <li>
+        <div class="v-h"><b>科研效率</b><span>提升文献采集效率，缩短资料准备时间</span></div>
+        <div class="v-b">
+          <p>文献检索、下载、翻译、去重原本分散在四五个网站。现在一次检索就能拿到题录、摘要与开放获取全文，并按需翻成中文，为课题准备和专业资料整理省下大量手工收集时间。</p>
+        </div>
+      </li>
+      <li>
+        <div class="v-h"><b>文件安全</b><span>简化加密操作，提升重要文件保护效率</span></div>
+        <div class="v-b">
+          <p>科研资料、项目文件、内部业务文档在对外流转前可以一键加密封装，收件人无需安装任何软件即可打开；加密结果保留原文件名，减少「不知道该解哪个」的沟通成本。</p>
+          <div class="v-m">常见文件加密任务的处理耗时降低 <b>30%+</b></div>
+        </div>
+      </li>
+      <li>
+        <div class="v-h"><b>管理规范</b><span>推动业务流程标准化与可视化</span></div>
+        <div class="v-b">
+          <p>线上化审核、床位状态可视化、表单与项目进度跟踪，让「现在到哪一步、谁在处理」变成可查的状态，而不是靠群里再问一遍。减少反复确认与人工传递造成的遗漏。</p>
+        </div>
+      </li>
+      <li>
+        <div class="v-h"><b>复制推广</b><span>沉淀可复用的轻量化数字工具</span></div>
+        <div class="v-b">
+          <p>模块化设计 + 原型验证 + 持续迭代，让第二个系统的成本明显低于第一个：统一登录、使用统计、错误说明、版本归档都是复用的。这套思路对其他部门的轻量工具同样适用。</p>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ 4. 经历证明 ============ -->
+<section id="evidence">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker"><span class="idx">05</span></div>
+      <h2>六个有据可查的闭环：现象 → 根因 → 处置 → 验收</h2>
+      <p>内部系统的可信度不在功能列表，而在“出问题之后发生了什么”。以下条目均来自版本记录与测试汇总，已隐去服务器地址、账号与业务数据。</p>
+    </div>
+
+    <div class="ev-grid">
+      <details class="ev" open>
+        <summary><span class="ev-no">01</span><span class="ev-txt">早期版本公网可达但未做访问控制，任何人都能下载工具、打开在线系统<small>安全 · 身份</small></span><span class="ev-arrow">›</span></summary>
+        <div class="ev-body">
+          <div class="qa"><b>现象</b><span>任何人拿到域名就能下载 exe、打开在线工具，而工具里是考生名单、成绩表这类数据；使用统计只看到匿名访客号，看不出是谁。</span></div>
+          <div class="qa"><b>根因</b><span>平台从桌面单机形态直接搬到公网，鉴权层从未实现——不是配置疏漏，而是缺一层设计。</span></div>
+          <div class="qa"><b>处置</b><span>新增本地账号登录与会话（有效期 2 小时）、登录后回填人员姓名；统计口径改为按账号归因。</span></div>
+          <div class="qa"><b>验收</b><span>未登录访问受限；报表可按账号查看“谁、用了哪个系统、用了多久”。</span></div>
+        </div>
+      </details>
+
+      <details class="ev">
+        <summary><span class="ev-no">02</span><span class="ev-txt">新建账号一登录就有大量历史使用记录<small>数据口径</small></span><span class="ev-arrow">›</span></summary>
+        <div class="ev-body">
+          <div class="qa"><b>现象</b><span>管理员新建账号后，报表里立刻出现该账号的历史使用记录，明显不合理。</span></div>
+          <div class="qa"><b>根因</b><span>聚合身份用了多字段兜底取值，账号为空时回落到访客标识，导致记录被“认领”到新账号。</span></div>
+          <div class="qa"><b>处置</b><span>改为严格的账号口径：无账号即为访客，不再向上兜底；历史数据按新口径重算。</span></div>
+          <div class="qa"><b>验收</b><span>新账号初始记录为 0；统计结果可解释、可复算。</span></div>
+        </div>
+      </details>
+
+      <details class="ev">
+        <summary><span class="ev-no">03</span><span class="ev-txt">手机打开整页被缩放成“蚂蚁字”，床位系统点进去打不开<small>移动端 · 反代</small></span><span class="ev-arrow">›</span></summary>
+        <div class="ev-body">
+          <div class="qa"><b>现象</b><span>同事反馈手机上整页被缩小、按钮点不准；床位预约系统在手机上无法打开。</span></div>
+          <div class="qa"><b>根因</b><span>桌面壳式布局写死了最小宽度，手机按整页缩放；床位系统走独立域名与端口，与平台不同源。</span></div>
+          <div class="qa"><b>处置</b><span>改为响应式布局（断点重排而非缩放）；床位系统改由平台反代接入，统一入口。</span></div>
+          <div class="qa"><b>验收</b><span>手机端可正常阅读与点击；从平台进入床位系统无需额外地址。</span></div>
+        </div>
+      </details>
+
+      <details class="ev">
+        <summary><span class="ev-no">04</span><span class="ev-txt">“点了没反应”，使用者不知道发生了什么<small>可观测性</small></span><span class="ev-arrow">›</span></summary>
+        <div class="ev-body">
+          <div class="qa"><b>现象</b><span>点技能卡片有时打不开，页面没有解释，使用者只能反复点击或来问。</span></div>
+          <div class="qa"><b>根因</b><span>缺少事前可用性提示，异常时把英文异常直接抛到页面；超时与连不上被混为一谈。</span></div>
+          <div class="qa"><b>处置</b><span>增加端口探活（短超时、并行、结果缓存），卡片上直接标注“暂不可用”；重写出错页，按“发生了什么 / 你可以怎么做 / 给管理员看的技术信息”分层，超时与连不上分开表述。</span></div>
+          <div class="qa"><b>验收</b><span>不可用时能提前看到提示；出错页给出可执行动作，技术信息可一键复制给管理员。</span></div>
+        </div>
+      </details>
+
+      <details class="ev">
+        <summary><span class="ev-no">05</span><span class="ev-txt">“登录已过期”让使用者以为系统坏了<small>文案 · 体验</small></span><span class="ev-arrow">›</span></summary>
+        <div class="ev-body">
+          <div class="qa"><b>现象</b><span>会话到期时出现“登录已过期”，使用者第一反应是系统故障，且登录后被丢回首页、丢失刚才要打开的页面。</span></div>
+          <div class="qa"><b>根因</b><span>把正常会话续期说成异常；登录跳转没有携带来源页。</span></div>
+          <div class="qa"><b>处置</b><span>文案改为“需要重新登录”并说明原因与时长；登录时带上来源页，登录后自动回到原页面。</span></div>
+          <div class="qa"><b>验收</b><span>提示可被理解；续登后不再丢失操作路径。测试中禁止旧文案回潮。</span></div>
+        </div>
+      </details>
+
+      <details class="ev">
+        <summary><span class="ev-no">06</span><span class="ev-txt">一个工具监听了所有网卡，可绕过平台登录直接访问<small>安全收敛</small></span><span class="ev-arrow">›</span></summary>
+        <div class="ev-body">
+          <div class="qa"><b>现象</b><span>上线后逐个端口体检发现：6 个在线工具里有 1 个监听全部网卡，从其他机器可直接访问，跳过登录门与使用记账——而它处理的正是考核名单与成绩。</span></div>
+          <div class="qa"><b>根因</b><span>该工具源码里监听地址是硬编码，服务配置里的环境变量根本没被读取。</span></div>
+          <div class="qa"><b>处置</b><span>改为读取环境变量并默认回环；运行配置同步收紧；部署脚本默认值一并修正，避免再次生成同类配置。</span></div>
+          <div class="qa"><b>验收</b><span>外部直连失败、平台反代正常、探活仍为健康；新增用例钉死“工具只绑回环、平台才对外”。</span></div>
+        </div>
+      </details>
+    </div>
+
+    <!-- 预留展示位 -->
+    <div class="shots">
+      <div class="shots-hd">
+        <h3>过程材料</h3>
+        <span>手机端实拍与交付物清单；八段录屏见上方「系统实录」</span>
+      </div>
+      <div class="shot-grid two">
+        <figure class="shot" style="margin:0">
+          <div class="frame"><img src="assets/shot-mobile.png" alt="手机端：床位平面图、快捷预约、问卷填写三屏" loading="lazy"></div>
+          <figcaption class="cap"><b>手机端（真机比例 390×844）</b><small>床位、招募、问卷本身就是手机优先的场景：平面图按楼层收起、预约按钮改成一列、问卷可语音填写。</small><span class="tag">真实截图</span></figcaption>
+        </figure>
+        <figure class="shot" style="margin:0">
+          <div class="frame"><img src="assets/shot-deliver.png" alt="文档中心 5 份展示文档与床位预约系统信任证书交付包" loading="lazy"></div>
+          <figcaption class="cap"><b>交付物</b><small>文档中心里 5 份产品展示文档可在线查看；证书交付包 6 个文件，同事解压后双击「信任证书.bat」即可装好。</small><span class="tag">真实截图</span></figcaption>
+        </figure>
+      <figure class="shot wide" style="margin:0">
+        <div class="frame"><img src="assets/wecom-workbench.png" alt="企业微信工作台中的 SKILL 工作台应用入口" loading="lazy"></div>
+        <figcaption class="cap">
+          <b>上架企业微信工作台</b>
+          <small>平台以「SKILL 工作台」应用进入公司企业微信，和打卡、审批、报销并列在同一屏。同事不用记网址、不用装客户端，从企微点一下就能进；账号来自企业微信通讯录同步，谁能用哪些系统在平台侧统一配置。</small>
+          <span class="tag">真实截图</span>
+        </figcaption>
+      </figure>
+
+      </div>
+    </div>
+
+    <!-- 可运行的脱敏副本：推上 GitHub 后，把下面四个 href 换成真实地址
+         crypto      https://<账号>.github.io/crypto-demo/
+         bed         https://github.com/<账号>/resource-booking-demo
+         tablecheck  https://github.com/<账号>/table-check
+         hub         https://github.com/<账号>/skill-hub-demo -->
+    <div class="demos">
+      <div class="demos-hd">
+        <h3>可运行的脱敏副本</h3>
+        <span>按架构重写，去掉真实业务与账号；加密工具可以直接在本页试用</span>
+      </div>
+      <ul class="demo-list">
+        <li>
+          <b>本地文件加密</b>
+          <span>AES-256-GCM + PBKDF2，加解密全程留在浏览器，文件不上传</span>
+          <span class="demo-act">
+            <button class="demo-link live" id="openTrial" type="button">在线试用 →</button>
+            <a class="demo-src" href="https://github.com/zhangzicong72-cloud/crypto-demo" target="_blank" rel="noopener">源码 ↗</a>
+          </span>
+        </li>
+        <li>
+          <b>共享资源预约</b>
+          <span>移动端优先；时间重叠与整理间隔由服务端判定，冲突给出替代时段</span>
+          <span class="demo-act">
+            <a class="demo-link" href="https://github.com/zhangzicong72-cloud/bed-booking-demo" target="_blank" rel="noopener">源码 ↗</a>
+            <em class="demo-meta">Flask · 18 项测试</em>
+          </span>
+        </li>
+        <li>
+          <b>表格核查</b>
+          <span>两份表按主键对齐，输出四类差异，零依赖、结果保持原表顺序</span>
+          <span class="demo-act">
+            <a class="demo-link" href="https://github.com/zhangzicong72-cloud/table-check-demo" target="_blank" rel="noopener">源码 ↗</a>
+            <em class="demo-meta">纯 Python · 16 项测试</em>
+          </span>
+        </li>
+        <li>
+          <b>工具门户</b>
+          <span>清单即配置、票据单点登录、按账号统计使用时长</span>
+          <span class="demo-act">
+            <a class="demo-link" href="https://github.com/zhangzicong72-cloud/skill-hub-demo" target="_blank" rel="noopener">源码 ↗</a>
+            <em class="demo-meta">Flask · 28 项测试</em>
+          </span>
+        </li>
+      </ul>
+      <p class="demos-note">四个仓库均已公开，带单元测试与运行说明；页面中的系统与数据均为示例，不含任何真实记录。</p>
+    </div>
+
+    <!-- 在线试用：加密工具（内嵌，不依赖外部部署） -->
+    <div class="trial" id="trial" hidden>
+      <div class="trial-bg" data-close></div>
+      <div class="trial-box" role="dialog" aria-modal="true" aria-labelledby="trialTitle">
+        <div class="trial-hd">
+          <b id="trialTitle">本地文件加密 · 试用</b>
+          <button class="trial-x" type="button" data-close aria-label="关闭">✕</button>
+        </div>
+        <p class="trial-sub">文件不会离开这台设备：加解密都在浏览器里完成（AES-256-GCM，口令经 PBKDF2 迭代 20 万次派生）。</p>
+
+        <div class="trial-row">
+          <label class="trial-drop">
+            <input type="file" id="tFile" hidden>
+            <span>① 选择要加密的文件</span>
+            <b id="tName">未选择</b>
+          </label>
+          <input type="password" id="tPw" placeholder="设一个口令（至少 8 位）" autocomplete="new-password">
+          <button class="trial-act" id="tEnc" type="button">加密并下载 .encx</button>
+        </div>
+
+        <div class="trial-sep"></div>
+
+        <div class="trial-row">
+          <label class="trial-drop">
+            <input type="file" id="tBox" accept=".encx,application/json" hidden>
+            <span>② 选择 .encx 解密</span>
+            <b id="tBoxName">未选择</b>
+          </label>
+          <input type="password" id="tPw2" placeholder="输入加密时的口令" autocomplete="off">
+          <button class="trial-act ghost" id="tDec" type="button">解密并下载</button>
+        </div>
+
+        <p class="trial-msg" id="tMsg"></p>
+      </div>
+    </div>
+
+
+    <!-- 时间线 -->
+    <div class="timeline">
+      <div class="tl">
+        <div class="tl-item"><b>2026.09</b><span>桌面启动器 MVP：清单驱动，4 个工具一键启动，版本归档约定成型。</span></div>
+        <div class="tl-item"><b>2026.10 上</b><span>在线化：登录与会话、按账号使用统计、单点登录、模块反代、文档中心与使用指引。</span></div>
+        <div class="tl-item"><b>2026.10 下</b><span>可用性与安全收敛：探活与分级错误页、文案与移动端修复、端口体检与监听收敛。</span></div>
+        <div class="tl-item"><b>2026.11</b><span>能力扩展：技能自助提交与三层机审、语音问卷、文献翻译链路打通。</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 5. 总结 ============ -->
+<section id="summary">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker"><span class="idx">06</span></div>
+      <h2>一个人的端到端交付，靠的是把不确定性压到可控</h2>
+      <p>我的方法不复杂：先跑通最小可用，再针对真实规则适配；每个改动都有测试与版本可回退；凡是模型可能出错的地方，都留人工确认的口子。</p>
+    </div>
+
+    <div class="sum-grid">
+      <div class="sum-card">
+        <h3><span class="dot"></span>我能独立完成的</h3>
+        <ul class="sum-list">
+          <li>把一句模糊的业务诉求，拆成可验收的功能边界与数据结构。</li>
+          <li>独立完成 Web 前后端 + 桌面打包 + 部署脚本 + 文档培训的完整交付。</li>
+          <li>把 AI 能力（翻译、语音、机审）接进既有流程，并设计人工兜底。</li>
+          <li>建立测试与版本治理：改动可验证、上线可回退、故障可追溯。</li>
+        </ul>
+      </div>
+      <div class="sum-card do">
+        <h3><span class="dot"></span>我的判断偏好</h3>
+        <ul class="sum-list">
+          <li><b>先跑通，再抽象。</b>不为想象中的复用提前设计，等第二个场景出现再抽公共层。</li>
+          <li><b>规则写进代码。</b>靠人记住的约束，等于没有约束。</li>
+          <li><b>默认安全。</b>只绑回环、最小权限、机审拿不准就转人工。</li>
+          <li><b>报错要能被人读懂。</b>说清发生了什么、下一步做什么。</li>
+        </ul>
+      </div>
+      <div class="sum-card no">
+        <h3><span class="dot"></span>需要协作的部分</h3>
+        <ul class="sum-list">
+          <li><b>企业 IT</b>：服务器与网络、统一身份认证的账号源、域名与网关证书、内网访问策略。</li>
+          <li><b>业务方</b>：业务规则的最终解释与审批（如合格线、清洁间隔、研发占比口径）。</li>
+          <li><b>合规</b>：数据留存范围与对外分享的授权审批。</li>
+        </ul>
+      </div>
+      <div class="sum-card">
+        <h3><span class="dot"></span>明确的限制</h3>
+        <ul class="sum-list">
+          <li>单人交付，无专职测试与设计；测试覆盖以关键路径与回归为主。</li>
+          <li>未接入院内业务系统数据，跨系统联动仍以人工衔接为主。</li>
+          <li>工时节省与错误率这类对照型指标暂无上线前基线，因此只呈现平台侧可核实的会话数、人数与操作时长。</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="ask">
+      <h3>如果你在做内部工具或 AI 落地，我们可以聊得更具体</h3>
+      <p>我愿意细讲任何一个案例的取舍：为什么这样分层、哪里做了妥协、哪些做法在第二次复用时就失效了。</p>
+      <div class="row">
+        <span>内部工具平台化</span><span>AI 人机协同设计</span><span>垂直业务规则建模</span><span>单机到在线化的迁移</span><span>交付与版本治理</span>
+      </div>
+      <div class="contact">
+        <a href="mailto:cz011340@163.com">cz011340@163.com</a>
+        <a href="tel:+8613610345127">136 1034 5127</a>
+      </div>
+    </div>
+
+    
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 张梓聪 · 作品集（案例版）· 最近更新 2026-12-02</span>
+    <span>数据来源：平台清单、版本记录与测试汇总；使用类数据取自平台按账号的记录。</span>
+    <span><a href="mailto:cz011340@163.com">cz011340@163.com</a> · <a href="tel:+8613610345127">136 1034 5127</a></span>
+    <a href="#top">回到顶部 ↑</a>
+  </div>
+</footer>
+
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  // 案例切换
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
+  var panels = Array.prototype.slice.call(document.querySelectorAll('.panel'));
+  function select(id){
+    tabs.forEach(function(t){ t.setAttribute('aria-selected', String(t.dataset.case === id)); });
+    panels.forEach(function(p){ p.classList.toggle('is-on', p.id === 'case-' + id); });
+  }
+  tabs.forEach(function(t, i){
+    t.addEventListener('click', function(){ select(t.dataset.case); });
+    t.addEventListener('keydown', function(e){
+      var next = null;
+      if(e.key === 'ArrowRight') next = tabs[(i + 1) % tabs.length];
+      if(e.key === 'ArrowLeft') next = tabs[(i - 1 + tabs.length) % tabs.length];
+      if(next){ e.preventDefault(); next.focus(); select(next.dataset.case); }
+    });
+  });
+
+  // 回到顶部
+  var top = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    top.classList.toggle('on', window.scrollY > 600);
+  }, {passive:true});
+  top.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+
+  // 打印前展开全部折叠项
+  var opened = [];
+  window.addEventListener('beforeprint', function(){
+    if(window.__bandFinish) window.__bandFinish();
+    opened = [];
+    document.querySelectorAll('details.ev').forEach(function(d, i){
+      if(!d.open){ opened.push(i); d.open = true; }
+    });
+  });
+  window.addEventListener('afterprint', function(){
+    var all = document.querySelectorAll('details.ev');
+    opened.forEach(function(i){ if(all[i]) all[i].open = false; });
+    opened = [];
+  });
+
+  // 系统切换器
+  var sysBtns = Array.prototype.slice.call(document.querySelectorAll('.sys-item'));
+  var sysPanels = Array.prototype.slice.call(document.querySelectorAll('.sys-panel'));
+
+  function showSys(key){
+    sysBtns.forEach(function(b){
+      var on = b.getAttribute('data-sys') === key;
+      b.classList.toggle('is-on', on);
+      b.setAttribute('aria-selected', on ? 'true' : 'false');
+    });
+    sysPanels.forEach(function(p){
+      var on = p.id === 'sys-' + key;
+      p.classList.toggle('is-on', on);
+      if(!on){
+        var v = p.querySelector('video');
+        var btn = p.querySelector('.sys-play');
+        if(v){ v.pause(); v.controls = false; }
+        if(btn){ btn.hidden = false; }
+      }
+    });
+  }
+
+  sysBtns.forEach(function(b, i){
+    b.addEventListener('click', function(){ showSys(b.getAttribute('data-sys')); });
+    b.addEventListener('keydown', function(e){
+      if(e.key === 'ArrowDown' || e.key === 'ArrowRight'){
+        e.preventDefault(); sysBtns[(i + 1) % sysBtns.length].focus();
+      }
+      if(e.key === 'ArrowUp' || e.key === 'ArrowLeft'){
+        e.preventDefault(); sysBtns[(i - 1 + sysBtns.length) % sysBtns.length].focus();
+      }
+    });
+  });
+
+  // 每段视频：点封面播放，结束回到封面
+  sysPanels.forEach(function(p){
+    var v = p.querySelector('video');
+    var btn = p.querySelector('.sys-play');
+    if(!v || !btn) return;
+    btn.addEventListener('click', function(){
+      v.controls = true;
+      var pr = v.play();
+      if(pr && pr.catch) pr.catch(function(){ v.controls = true; });
+      btn.hidden = true;
+    });
+    v.addEventListener('ended', function(){
+      v.controls = false;
+      v.pause();
+      btn.hidden = false;
+    });
+  });
+
+
+  // 数据带：进入视口时数字从 0 滚到目标值（只跑一次，尊重 reduced-motion）
+  (function(){
+    var band = document.querySelector('.band-nums');
+    if(!band) return;
+    var items = [].slice.call(band.querySelectorAll('b'));
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var targets = items.map(function(el){
+      var n = parseInt((el.textContent || '').replace(/[^0-9]/g, ''), 10);
+      return isNaN(n) ? 0 : n;
+    });
+    if(reduce || !('IntersectionObserver' in window)){
+      return; // 保持静态数值
+    }
+    items.forEach(function(el){ el.textContent = '0'; });
+    var done = false;
+    function run(){
+      if(done) return;
+      done = true;
+      var t0 = performance.now(), dur = 1100;
+      function tick(now){
+        var p = Math.min(1, (now - t0) / dur);
+        var e = 1 - Math.pow(1 - p, 3); // easeOutCubic
+        items.forEach(function(el, i){
+          var v = Math.round(targets[i] * e);
+          el.textContent = v.toLocaleString('en-US');
+        });
+        if(p < 1) requestAnimationFrame(tick);
+      }
+      requestAnimationFrame(tick);
+    }
+    // 以「元素顶部进入视口下 1/4」为触发点：不论屏幕高矮都能在刚好看得见时启动
+    // 打印/导出 PDF 时直接落到终值，避免导出到「0」
+    window.__bandFinish = function(){
+      items.forEach(function(el, i){ el.textContent = targets[i].toLocaleString('en-US'); });
+      done = true;
+    };
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(en){ if(en.isIntersecting) run(); });
+    }, {threshold: 0, rootMargin: "0px 0px -22% 0px"});
+    io.observe(band);
+  })();
+
+
+  // ---- 在线试用：文件加密（AES-GCM + PBKDF2），全程本地 ----
+  (function(){
+    var trial = document.getElementById('trial');
+    if (!trial) return;
+    var ITERS = 200000;
+    var msg = document.getElementById('tMsg');
+    var fileEnc = document.getElementById('tFile');
+    var fileBox = document.getElementById('tBox');
+    var nameEnc = document.getElementById('tName');
+    var nameBox = document.getElementById('tBoxName');
+    var encData = null;
+
+    function b64(buf){ return btoa(String.fromCharCode.apply(null, new Uint8Array(buf))); }
+    function unb64(str){ return Uint8Array.from(atob(str), function(c){ return c.charCodeAt(0); }); }
+    function human(n){ return n < 1024 ? n + ' B' : n < 1048576 ? (n/1024).toFixed(1) + ' KB' : (n/1048576).toFixed(2) + ' MB'; }
+    function say(text, kind){ msg.textContent = text; msg.className = 'trial-msg' + (kind ? ' ' + kind : ''); }
+
+    function derive(password, salt){
+      return crypto.subtle.importKey('raw', new TextEncoder().encode(password), 'PBKDF2', false, ['deriveKey'])
+        .then(function(base){
+          return crypto.subtle.deriveKey(
+            { name:'PBKDF2', salt: salt, iterations: ITERS, hash:'SHA-256' },
+            base, { name:'AES-GCM', length:256 }, false, ['encrypt','decrypt']);
+        });
+    }
+
+    function save(blob, name){
+      var a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = name;
+      a.click();
+      setTimeout(function(){ URL.revokeObjectURL(a.href); }, 4000);
+    }
+
+    function open(){
+      trial.hidden = false;
+      document.body.style.overflow = 'hidden';
+      say('');
+      if (document.getElementById('tPw')) document.getElementById('tPw').focus();
+    }
+    function close(){
+      trial.hidden = true;
+      document.body.style.overflow = '';
+    }
+
+    document.getElementById('openTrial').addEventListener('click', open);
+    trial.addEventListener('click', function(e){ if (e.target.hasAttribute('data-close')) close(); });
+    document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && !trial.hidden) close(); });
+
+    fileEnc.addEventListener('change', function(){
+      var f = fileEnc.files[0];
+      nameEnc.textContent = f ? f.name + ' · ' + human(f.size) : '未选择';
+    });
+    fileBox.addEventListener('change', function(){
+      var f = fileBox.files[0];
+      if (!f) return;
+      f.text().then(function(txt){
+        try {
+          encData = JSON.parse(txt);
+          nameBox.textContent = (encData.name || '未知') + ' · ' + human(encData.size || 0);
+          say('');
+        } catch (err) {
+          encData = null;
+          nameBox.textContent = '不是有效的 .encx';
+          say('这个文件不是 .encx 容器', 'bad');
+        }
+      });
+    });
+
+    document.getElementById('tEnc').addEventListener('click', function(){
+      var f = fileEnc.files[0], pw = document.getElementById('tPw').value;
+      if (!f) return say('先选一个文件', 'bad');
+      if (pw.length < 8) return say('口令至少 8 位', 'bad');
+      say('加密中…');
+      var salt = crypto.getRandomValues(new Uint8Array(16));
+      var iv = crypto.getRandomValues(new Uint8Array(12));
+      var t0 = performance.now();
+      derive(pw, salt).then(function(key){
+        return f.arrayBuffer().then(function(raw){
+          return crypto.subtle.encrypt({ name:'AES-GCM', iv: iv }, key, raw);
+        });
+      }).then(function(cipher){
+        var box = {
+          v: 1, alg: 'AES-256-GCM',
+          kdf: { name:'PBKDF2', hash:'SHA-256', iters: ITERS, salt: b64(salt) },
+          iv: b64(iv), name: f.name, type: f.type || 'application/octet-stream',
+          size: f.size, data: b64(cipher)
+        };
+        var blob = new Blob([JSON.stringify(box)], { type:'application/json' });
+        save(blob, f.name + '.encx');
+        say('已生成 ' + f.name + '.encx · ' + human(blob.size) + ' · ' + Math.round(performance.now() - t0) + ' ms', 'ok');
+      }).catch(function(err){ say('加密失败：' + err.message, 'bad'); });
+    });
+
+    document.getElementById('tDec').addEventListener('click', function(){
+      var pw = document.getElementById('tPw2').value;
+      if (!encData) return say('先选一个 .encx 文件', 'bad');
+      if (!pw) return say('请输入口令', 'bad');
+      say('解密中…');
+      var iv = unb64(encData.iv);
+      derive(pw, unb64(encData.kdf.salt)).then(function(key){
+        return crypto.subtle.decrypt({ name:'AES-GCM', iv: iv }, key, unb64(encData.data));
+      }).then(function(plain){
+        var blob = new Blob([plain], { type: encData.type || 'application/octet-stream' });
+        save(blob, encData.name || 'decrypted.bin');
+        say('已还原 ' + (encData.name || '文件') + ' · ' + human(blob.size), 'ok');
+      }).catch(function(){
+        say('解密失败：口令不对，或文件已被修改', 'bad');
+      });
+    });
+  })();
+
+  // 阅读进度 + 导航高亮
+  var bar = document.getElementById('scrollBar');
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a'));
+  var targets = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+
+  function paint(){
+    var h = document.documentElement.scrollHeight - window.innerHeight;
+    var p = h > 0 ? Math.min(1, Math.max(0, window.scrollY / h)) : 0;
+    if(bar) bar.style.width = (p * 100).toFixed(2) + '%';
+
+    var y = window.scrollY + 120, idx = -1;
+    targets.forEach(function(el, i){
+      if(el && el.offsetTop <= y) idx = i;
+    });
+    navLinks.forEach(function(a, i){ a.classList.toggle('on', i === idx); });
+  }
+  window.addEventListener('scroll', paint, {passive:true});
+  window.addEventListener('resize', paint);
+  paint();
+})();
+</script>
+</body>
+</html>
